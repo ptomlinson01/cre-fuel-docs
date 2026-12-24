@@ -34,6 +34,7 @@
             "group": "Getting Started",
             "pages": [
               "getting-started/introduction",
+              "getting-started/video-tutorials",
               "getting-started/first-login",
               "getting-started/setup-your-phone",
               "getting-started/import-contacts",
