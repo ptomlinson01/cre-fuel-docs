@@ -32,15 +32,63 @@ Entering the wrong one inflates your production, and it stays inflated all year.
 
 **Closing entity is required**, and it is the field to get right even though it feels like paperwork.
 
-It is the name the money is actually paid against, the escrow or title company's name for the transaction. It is what lets CRE Fuel match a commission check to the deal it belongs to when the check arrives weeks later, often with nothing on it but that name.
+It is the name on the commission check: usually the client's LLC, or the client's own name if they do not use one. It is what lets CRE Fuel match a commission check to the deal it belongs to when the check arrives weeks later, often with nothing on it but that name.
 
 If you are unsure, use the client name. An imperfect closing entity is far better than a blank one.
 
-## What else gets captured
+<Note>
+  **Closing entity is the company, not the person.** The person behind it shows right underneath as **Closing contact**. CRE Fuel reads that from the **Deal team**: add them there as **Buyer** or **Tenant** and they show as the closing contact. Do not type a person's name into Closing entity to make room for them.
+</Note>
 
-- **Close date** — the date it actually closed, which is what puts it in the right year
-- **Consideration** — the sale price, or the lease value
-- **People paid** — co-agents on your side, the other side's broker, and referral fees you owe
+## What else the closing form asks
+
+- **Property**: required. Search by address. This is what files the deal under the right building.
+- **Total consideration**: the sale price, or the lease value.
+- **Final GCI**: the whole commission on the deal.
+- **Close date**: the date it actually closed, which is what puts it in the right year.
+- **Who bought it?**: shows on a sale where you represented the seller. Optional. It starts as the Buyer on the Deal team when there is one.
+- **I represented** and **Source**: which side you were on and where the deal came from.
+
+### A closed sale changes the owner
+
+When a sale closes, the building has a new owner, so CRE Fuel updates the property for you:
+
+- The old owner comes off the building as its owner. So does the old owner's point of contact.
+- The buyer becomes the owner. On a deal where you represented the seller, that is whoever you picked under **Who bought it?**. On a deal where you represented the buyer, it is your client.
+- Nobody loses history. The seller still shows as having sold the building with you.
+
+If you leave **Who bought it?** blank, the old owner still comes off and the building has no owner until you add one.
+
+## The deal numbers
+
+There is one place for the money on a deal, whether it is still open or already won. Open the deal and click **Edit all the numbers**. The window is called **Edit deal numbers**.
+
+It runs top to bottom, and changing any box updates everything below it:
+
+| Box | What it is |
+|---|---|
+| **Total consideration** | Sale price, or total lease value |
+| **Rate** and **Total deal commission (GCI)** | Price times rate, both sides |
+| **Fee %** and **Referral fees & deal expenses** | What comes off the top before the split |
+| **My split** and **My GCI (my share)** | Your share, before your brokerage's cut |
+| **My net** | What you take home |
+
+Fill these in while a deal is under contract. They show as Under contract on **Deals → Commissions**, and the closing form starts from them, so you never type them twice.
+
+### When the price changes
+
+- **A referral fee entered as a percent follows the price.** Type the percent in **Fee %** and the dollar amount moves when the commission moves. A fee typed as flat dollars stays put.
+- On the closing form, changing the price also moves the commission, your share and your net.
+
+### When you have a co-broker
+
+If a **Co-broker (your side)** is on the Deal team and nothing has come out of My GCI for them yet, the window tells you and offers a button to split it evenly: **Split it 50/50 with** their name (or **Split it evenly with** when there is more than one). One tap sets **My split**. Not an even split? Type your own share in **My split**.
+
+Once there is a split, the window also tells you in dollars what you keep and what goes to the other broker.
+
+### When My GCI is too big
+
+If **My GCI** is more than what is left to split, CRE Fuel flags it. That means nothing has come out yet for the referral fee or your co-broker. Type your share in **My split** (50 for a 50/50) and My GCI and My net follow.
 
 ## When the paycheck arrives
 
@@ -48,8 +96,10 @@ If you are unsure, use the client name. An imperfect closing entity is far bette
 
 There are two ways in, and they do the same thing:
 
-- **From the deal card:** open the deal that is in progress and click **Log the paycheck**. The deal is already picked.
-- **From the top:** **+ New → Log a Paycheck**, then snap the check. If the property address or the paying entity is on the check, CRE Fuel finds the deal already in progress and selects it for you. If not, type the property address and click **Find this deal + fill from its paperwork**.
+- **From the deal card:** open the deal and click **Log the paycheck**. The deal is already picked. This works on a deal still in progress, and on a deal you already closed that has no paycheck on it yet.
+- **From the top:** **+ New → Log a Paycheck**, then snap the check. If the property address or the paying entity is on the check, CRE Fuel finds the deal and selects it for you. If not, type the property address and click **Find this deal + fill from its paperwork**.
+
+Log a Paycheck looks at deals in progress and at deals closed in the last 12 months that have no money recorded yet. It can still find the deal when the name on the check is spelled a little differently from the one on the deal.
 
 <Warning>
   **Make sure the deal is selected** under "Is this for a deal you already have?" before you save. Selected, the check lands on that deal. Nothing selected, CRE Fuel creates a new closed deal card, and you end up with two.
@@ -57,17 +107,41 @@ There are two ways in, and they do the same thing:
 
 Log a Paycheck also covers a deal you are recording after the fact and a referral check another broker paid you. One check that pays several deals can be split across them from the same photo.
 
+### If the check is already logged
+
+CRE Fuel checks every check you log against the ones already booked, as soon as the photo is read.
+
+- **Same check number:** you get a warning that this check number is already logged, with the deal it is on. If it really is a different check, fix the number.
+- **No number on the earlier check:** CRE Fuel looks for the same amount, to the cent, within 10 days. If it finds one, the warning says a check for that amount looks already logged. If it is a different check, click **Log it anyway**.
+
+Either way the message is the same: do not enter it twice. If CRE Fuel could not run the check, it says so. Look before you save.
+
+### A closed deal with no paycheck yet
+
+Open a won deal and look at **Paychecks**. If it says "No paycheck logged on this deal yet", click **Log the paycheck** right there. It reads the deal's paperwork, fills in the numbers and puts the money on that deal. It never makes a second deal.
+
 ## Reading it off the paperwork
 
-You do not have to type any of this from a PDF. CRE Fuel reads the paperwork **filed on the deal**, such as your brokerage's commission billing form and the settlement statement, and fills every number: price, commission rate, total commission, anything paid off the top, your split and My GCI. On the deal card it is **Edit all the numbers → Fill from this deal's paperwork**, and Log a Paycheck runs the same read.
+You do not have to type any of this from a PDF. CRE Fuel reads the paperwork **filed on the deal**, such as your brokerage's commission billing form and the settlement statement, and fills every number: price, commission rate, total commission, anything paid off the top, your split and My GCI. On the deal card it is **Edit all the numbers → Fill from this deal's paperwork**, and Log a Paycheck runs the same read. Files on the deal's property are read too. See [The deal card](/deals/deal-card).
 
 When the paperwork disagrees, **the settlement statement wins for the dollars**, because prices and commissions often change after the commission form is filled out. Your **split percentage comes from the commission form**, because a percentage still holds after a price change. A fee that is on no document at all, such as an internal team cut, you type in yourself, and the rest of the numbers recalculate from it.
+
+**A lease closes the day it was fully signed.** For a lease, the close date comes from the signed lease, including its addenda, and never from the date rent starts. If CRE Fuel cannot find the signing date it leaves the date for you to fill in. A sale uses its close of escrow.
 
 <Tip>
   **Always check what it pulled before you save.** The numbers are presented for you to confirm, not applied silently, and My GCI is exactly the figure a document reader is most likely to get wrong, because the right number depends on which row is yours.
 
   If it cannot confidently tell which figure is your own share, it will leave it blank rather than guess. A blank you fill in beats a confident wrong number you never noticed.
 </Tip>
+
+## The commission ledger
+
+Go to **Deals → Commissions** and click **Ledger**. The **Commission ledger** lists every check, oldest first, on the date it landed.
+
+- **One row per check.** A lease paid in two halves is two rows, each with its own date.
+- **Check #** shows the check number when one was saved, so you can line the ledger up against your stubs.
+- **Tap a date** to fix a check that was dated wrong.
+- **CSV** downloads the same rows for a spreadsheet.
 
 <Note>
   Add a note with the final terms after closing. The next time a client asks for a comp, or you need to remember what actually happened on a deal from eighteen months ago, that note is the thing you will want.

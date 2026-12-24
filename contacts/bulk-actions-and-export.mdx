@@ -1,0 +1,119 @@
+---
+title: "Bulk Actions and Export: Change, Email, Export, or Delete a Whole List"
+sidebarTitle: "Bulk Actions and Export"
+description: "Select every contact a filter matches, then edit them in one pass, export them to a CSV with or without notes, or delete them while keeping anyone on a tag you name."
+---
+
+When the same change applies to a hundred people, do it once. Everything on this page happens on the Contacts list on a computer. The phone shows the list without these controls.
+
+## Select Contacts
+
+<Steps>
+  <Step title="Tick the rows you want">
+    Tick the box at the start of a row. Tick the box in the heading row to select everyone on the page you are looking at.
+  </Step>
+  <Step title="Select the whole filtered list">
+    A page holds up to 200 rows. When your filter matches more than the page shows, ticking the whole page brings up a line that reads **All 200 on this page are selected.** with a link beside it: **Select all 339 matching contacts** (with your own numbers). Click it.
+  </Step>
+  <Step title="Check the count">
+    The line changes to **All 339 matching contacts are selected.** From here Export, Call all, and every bulk action work on the whole set, across every page.
+  </Step>
+</Steps>
+
+Click **Clear selection** to start over. Changing a filter also clears the selection, because a different filter is a different set of people.
+
+<Note>
+  Ticks made by hand only cover the page you are on, and moving to the next page drops them. To work across pages, use **Select all matching contacts**. That selection stays put while you page or sort.
+</Note>
+
+## The Bulk Bar
+
+As soon as one row is ticked, a bar appears at the bottom right showing how many are selected.
+
+| Button | What it does |
+|---|---|
+| **Create Lead** | Makes a lead for the contact. Works with exactly one contact selected. |
+| **Edit** | Opens the bulk edit form. See below. |
+| **Email** | Sends an individual email to each selected contact. |
+| **Merge** | Combines two or more selected contacts into one. See [Duplicates](/contacts/duplicates). |
+| **Properties** | For the same owner entered several times, once per building: keeps one contact and turns each address into a property. Needs two or more selected. |
+| **Add to Campaign** | Puts everyone selected into a campaign you pick. |
+| **Delete** | Deletes everyone selected. See below. |
+
+## Edit Many Contacts at Once
+
+Click **Edit**. The form is titled **Edit 339 contacts** (with your own count). Fill in only the rows you want to change and leave the rest alone. Everything you fill in runs when you click **Apply Changes**.
+
+| Row | What it does |
+|---|---|
+| **Assigned to** | Hands every selected contact to one teammate, or choose **Unassigned**. |
+| **Add tag** / **Remove tag** | Adds or removes one tag. |
+| **Add contact type** / **Remove contact type** | Adds or removes one Contact Type. A contact can hold several types, and the others are kept. Someone who is Broker and Investor stays both when you add Vendor. |
+| **Add lead source** / **Remove lead source** | Sets or clears the lead source. **Any lead source (clear all)** removes whatever is there. |
+| **Add to campaign** / **Remove from campaign** | Puts people into a campaign or takes them out. |
+| **Marketing subscription** | Tick **Unsubscribe from all marketing** to unsubscribe everyone selected. |
+
+<Note>
+  **A long run shows its progress.** Beside the buttons at the bottom of the form you see a running count, for example `Add tag "broker" (120 of 904)`, with a reminder to keep the tab open. If any contacts fail, they are listed there too.
+</Note>
+
+<Tip>
+  If a run stops partway, click **Apply Changes** again. Adding or removing a tag skips everyone who is already done, so a second run only touches the contacts that still need it.
+</Tip>
+
+## Delete Many Contacts, Keeping the Ones on a Tag
+
+<Steps>
+  <Step title="Select the contacts and click Delete">
+    The confirmation opens as **Delete 339 contacts?** (with your own count).
+  </Step>
+  <Step title="Name the tags to protect">
+    Under **Keep anyone who has any of these tags**, pick one or more tags: past clients, a live campaign, anyone you never want removed by accident. Leave it empty to delete everyone selected.
+  </Step>
+  <Step title="Click Delete permanently">
+    Each contact is checked again at the moment it is deleted. Anyone carrying one of your protected tags is skipped.
+  </Step>
+  <Step title="Read the result">
+    When some were kept, the window stays open and tells you how many were deleted and how many were kept, so a shorter count never looks like a mistake.
+  </Step>
+</Steps>
+
+<Warning>
+  Deleting removes the contact from your account along with the conversations, leads, and tasks tied to them. Export the list first if there is any chance you will want it back.
+</Warning>
+
+## Export a List to a CSV
+
+The export button sits at the top right of the Contacts list, and its label tells you what you will get.
+
+| The button reads | What downloads |
+|---|---|
+| **Export all 339** | Nothing is ticked, so you get every contact your current filter matches, across all pages. |
+| **Export 25 selected** | Only the rows you ticked. |
+
+The file has the same columns your list is showing, in the same order. To add or drop a column first, click **Change columns**.
+
+### Include Notes
+
+Tick **Include notes** beside the export button to add a **Notes** column to the file. It holds every note on each contact, newest first, each with its date. It is off unless you tick it, because reading the notes makes a large export slower.
+
+### Export Your Whole Book
+
+To download everyone at once, go to **Settings → Account → Import & Export Contacts** and click **Download CSV** under **Export your contacts**. That file has names, emails, phones, company, tags, and mailing address, and opens in Excel or Google Sheets.
+
+## Cold Call Sheet: Export and Delete
+
+On the **Cold Call Sheet** list, a second button appears: **Export CSV & delete**. It downloads a Mojo-ready file and then asks before deleting those contacts from CRE Fuel.
+
+- **Include notes** is ticked for you on this list, because the file becomes the only copy.
+- The file always carries the addresses of the properties each person owns, leases, or asked about.
+- Nothing is deleted until you confirm, and the confirmation names the file so you can check it is in your Downloads first.
+- Anyone whose notes or properties could not be read is held back and stays in CRE Fuel.
+
+<Warning>
+  This delete is permanent. If the confirmation says the notes are not in the file, click **Cancel**, tick **Include notes**, and run it again.
+</Warning>
+
+## Call the List Instead
+
+**Call all** sits beside the export button and shows the number of people it will load. It calls the ticked rows, or everyone the filter matches when nothing is ticked, one by one. It takes lists of up to 300. See [Guided Call Sessions](/calling-texting/guided-call-sessions).

@@ -4,7 +4,7 @@ sidebarTitle: "Cadences"
 description: "Tag a seller and CRE Fuel starts a call clock for them. Cadences are already running on your account, with sensible spacing you can change."
 ---
 
-A cadence is **how often you call a tag**. Tag a contact as a hot seller and they go on a two-day clock. Log the call and the clock resets. When they come due again, they show up on your call list.
+A cadence is **how often you call a tag**. Tag a contact as a hot seller and they go on a two-day clock. Have a real conversation and the clock restarts. When they come due again, they show on your dashboard under **What should I do right now?**
 
 <Note>
   **This is already on.** You do not build a cadence, assign it, or start it. Cadences ship switched on with sensible spacing, and tagging a contact is the only action you take.
@@ -30,43 +30,86 @@ A cadence is **how often you call a tag**. Tag a contact as a hot seller and the
   <Step title="You tag the contact">
     Add `seller-hot`, `seller-12-mo`, or `seller-10-yr` to a contact. That is the whole setup.
   </Step>
-  <Step title="The clock starts">
-    CRE Fuel tracks when you last spoke to them and counts forward by that tag's spacing.
+  <Step title="The clock starts at your first conversation">
+    CRE Fuel tracks when you last had a real exchange with them and counts forward by that tag's spacing. Someone you have never been in contact with is not on the clock yet, so a fresh import does not flood your list.
   </Step>
   <Step title="They surface when due">
-    Once they pass their interval, they appear on your call list to be worked.
+    Once they pass their interval, they appear on your dashboard under **What should I do right now?** with a badge like "due today" or "3d due".
   </Step>
-  <Step title="Logging the call resets it">
-    Log the call and the clock starts again from that day. There is nothing to tick off and nothing to reschedule.
-  </Step>
-</Steps>
+  <Step title="A real exchange restarts it">
+    The clock restarts when one of three things happens:
 
-<Tip>
-  If a contact carries more than one of these tags, the **most urgent one wins**. Someone tagged both hot and 12-month is treated as hot, so you never under-call a live seller because of a leftover tag.
-</Tip>
-
-## Changing the spacing
-
-The numbers are defaults, not rules. If you work a hot seller every day rather than every second day, change it.
-
-<Steps>
-  <Step title="Open the settings">
-    Go to **Settings → Phone → Follow-up Cadences**.
-  </Step>
-  <Step title="Adjust the interval">
-    Change the number of days for any cadence to match how you actually work.
+    - **They reach out to you**: a text, an email or a call from them.
+    - **You log a call as a Conversation.**
+    - **You clear them** with the check mark on their dashboard row, which marks them handled.
   </Step>
 </Steps>
 
 <Warning>
-  Setting an interval to zero turns that cadence **off**. Contacts with that tag will stop surfacing on your call list.
+  **Nothing you only send restarts the clock.** An email, a campaign, a text or a voicemail leaves them on your list. You reached out, but nobody answered, so they stay due until someone does.
 </Warning>
+
+<Tip>
+  If a contact carries more than one of these tags, the one **highest in your cadence list wins**. Out of the box that is the most urgent one, so someone tagged both hot and 12-month is treated as hot.
+</Tip>
+
+## See where one person stands
+
+Open a contact who carries a cadence tag and look at the **Quick Summary** card. The **Call cadence** row shows the cadence they are on and one of:
+
+- **Next call** and a date, when they are inside their interval.
+- **Call due today**, or **Call due** with the number of days over, when the call is owed.
+- **Starts at your first conversation**, when the clock has not started yet.
+
+A contact with no cadence tag has no **Call cadence** row.
+
+## A new hot seller gets a call task right away
+
+The clock only brings someone back after their interval has passed. A seller who just went hot should not wait. So when a contact becomes `seller-hot` (from a Mojo call, on the contact page, or when the contact is created), CRE Fuel adds one task: **Call (name) (new hot seller)**, due 24 hours later.
+
+- It happens once, when they become hot. Someone already hot does not get a second one.
+- It is an ordinary task. You can finish it, move it or delete it on [Calls & Tasks](/calling-texting/calls-and-tasks).
+- Tagging many contacts hot in one bulk action does not create these tasks.
+
+## Changing your cadences
+
+The numbers are defaults, not rules. Go to **Settings → Phone → Follow-up Cadences**.
+
+<Steps>
+  <Step title="Adjust the spacing">
+    Change the number under **Call every** for any cadence. The smallest value is 1 day.
+  </Step>
+  <Step title="Add your own">
+    Click **Add cadence**, give it a **Name**, pick the **Tag** that puts a contact on it, and set the days. You can have up to 12.
+  </Step>
+  <Step title="Set the priority">
+    Use the up and down arrows. Order is priority: when a contact has more than one cadence tag, the one highest in the list wins.
+  </Step>
+  <Step title="Save">
+    Click **Save changes**. **Restore starter template** puts back the three seller cadences above.
+  </Step>
+</Steps>
+
+To stop a cadence, remove it with the trash icon and save. Contacts with that tag stop surfacing for a call.
+
+### Also create a task
+
+A cadence is a list of who to call, shown on your dashboard. If you would rather work from tasks, each cadence has an **Also create a task** switch. It is **off** unless you turn it on.
+
+- **Off:** when a call comes due, the person shows on your dashboard. No task is created.
+- **On:** when a call comes due, the person shows on your dashboard and also gets a call task, titled like "Call (name) (Hot Seller cadence)". You will find it on [Calls & Tasks](/calling-texting/calls-and-tasks).
+
+Tasks are added once a day, one per person per due call. If you switch this on for a cadence with a lot of overdue people, it catches up in daily batches rather than all at once.
+
+### Lease renewals
+
+The same settings page has a **Lease renewals** box. When a lease has an expiration date, CRE Fuel can put the renewal call on your dashboard ahead of time. You set the lead time on each lease. **Start new leases at** is only the number that box starts at (270 days out of the box), and changing it does not touch leases you have already set up.
 
 ## Cadences are calls, campaigns are email
 
 Two different systems, easy to confuse:
 
 - **Cadences** decide how often a tagged contact comes back around for **you to call**.
-- **Campaigns** send the **email and text** follow-up automatically. See [Nurture campaigns](/marketing/nurture-campaigns).
+- **Campaigns** send the **email** follow-up automatically. See [Nurture campaigns](/marketing/nurture-campaigns).
 
-A 12-month seller is on both: the campaign keeps in touch in writing, and the cadence brings them back to your call list every 30 days.
+A 12-month seller is on both: the campaign keeps in touch in writing, and the cadence brings them back to your dashboard every 30 days.

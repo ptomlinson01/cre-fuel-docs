@@ -6,7 +6,7 @@ description: "Two seller nurture campaigns come with your account, already writt
 
 A campaign is a sequence of messages that goes out over time, so a relationship stays warm without you remembering to write anything.
 
-Everything lives in one place: **Campaigns**. Nurture campaigns are not a separate section.
+Everything lives in one place: **Marketing → Campaigns** in the left sidebar. Nurture campaigns are not a separate section.
 
 ## Two seller nurtures come with your account
 
@@ -14,8 +14,8 @@ Everything lives in one place: **Campaigns**. Nurture campaigns are not a separa
 
 | Campaign | What it is for |
 |---|---|
-| **Seller 10-Year** | The long game. An owner who bought recently is not selling this quarter, but they will sell eventually, and the broker still in front of them then is the one who gets the call. |
-| **Seller 12-Month** | The nearer horizon, for owners closer to a decision. |
+| **Seller · 10-Year Stay-in-Touch** | The long game. An owner who bought recently is not selling this quarter, but they will sell eventually, and the broker still in front of them then is the one who gets the call. |
+| **Seller · 12-Month Warm-Up** | The nearer horizon, for owners closer to a decision. |
 
 <Warning>
   **Both ship dormant.** Nothing sends until you deliberately turn a campaign on. Your contacts will not receive anything you did not switch on yourself.
@@ -46,5 +46,62 @@ The 10-year sequence waits **two months** before the first message, then roughly
 That feels slow if you are used to marketing cadences. It is right for this job. An owner ten years from selling does not want to hear from you monthly, and a broker who shows up quarterly for a decade is remembered, while one who shows up weekly for a month gets filtered.
 
 <Tip>
-  Nothing stops you building your own campaigns alongside these. The two seller nurtures are a floor, not a ceiling.
+  Nothing stops you building your own campaigns alongside these. Click **New campaign** on the Campaigns page. The two seller nurtures are a floor, not a ceiling.
 </Tip>
+
+## Who is in a campaign
+
+A campaign starts for a contact when that contact carries the campaign's tag. Open a campaign to see the tag, on the line **Starts when a contact is tagged**.
+
+To put one person on a campaign, open the contact, find the **Campaigns** card and click **Add**. The same card shows where they are in each campaign they are on, for example "Step 3 of 25", with the date of the last and the next message.
+
+## Turning a campaign on
+
+Each campaign has an **On / Off** switch on its row.
+
+If the campaign has more than 50 people in it when you switch it on, CRE Fuel asks **Ease this list in?** Emailing everyone on day one can hurt your deliverability, so you choose the pace:
+
+| Choice | What it does |
+|---|---|
+| **Ease in** | Starts a set number of new people each day. The box is filled in with 50, which is the recommended pace. Type your own number, such as 75, to change it. |
+| **Send faster** | Starts up to 200 new people a day. 200 a day is the most any campaign will start. |
+
+Once a campaign is on, open it to see its pace, how many people have received something, and when the next send is.
+
+<Note>
+  There is also one master switch over every campaign, under **Settings → Email → Campaign Sending**. While it is off, no campaign sends. Switching any single campaign on turns it back on for the whole account, and the Campaigns page tells you when that happens.
+</Note>
+
+## When an email bounces
+
+If a campaign email comes back because the address does not exist, CRE Fuel stops emailing that person so the next messages are not sent to a dead address.
+
+- The contact is tagged `bad-email`, and campaigns and drips skip them from then on.
+- A note on the contact explains what happened.
+- A notice appears at the bell at the top of the screen, so someone knows to find the right address.
+- Calls, texts, and emails you send them by hand are not affected.
+
+A full mailbox, a delay, or a spam block does not stop the campaign. Only an address that could not be found does.
+
+## Resuming a stopped campaign
+
+When a campaign has stopped for a contact, the **Campaigns** card on that contact says why and what fixes it. For example: "Stopped after 3 of 25: their email bounced".
+
+<Steps>
+  <Step title="Fix what stopped it">
+    For a bounce, correct the email address on the contact. The `bad-email` tag clears itself and their campaigns pick back up where they left off.
+  </Step>
+  <Step title="If the address was right all along">
+    Remove the `bad-email` tag from the contact. The Campaigns card then reads "Nothing is blocking it now." Click **Resume campaign**.
+  </Step>
+</Steps>
+
+A resumed campaign continues from the step it stopped on, and the message goes out with the next daily send.
+
+<Warning>
+  A contact who opted out cannot be resumed. They asked not to be contacted, so the campaign stays off for them.
+</Warning>
+
+## Campaigns and your call cadence
+
+A campaign email does not reset the clock on a contact's [call cadence](/calling-texting/cadences). A message that went out on a schedule is not you reaching out, so the contact still comes up for a call when they are due.

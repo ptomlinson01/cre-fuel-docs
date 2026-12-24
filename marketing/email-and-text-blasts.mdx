@@ -1,42 +1,63 @@
 ---
-title: "Send Email and Text Blasts to Your Contacts in CRE Fuel"
+title: "Send an Email Blast to a List of Contacts in CRE Fuel"
 sidebarTitle: "Blasts"
-description: "Send a one-time email or text blast to a group of contacts in minutes. Reach the right people fast without touching each record one by one."
+description: "Send one email to a whole list of contacts in minutes. Each person gets their own individual, personalized email."
 ---
 
-Blasts let you send a single message to a group of contacts at once. Use them for market updates, new listings, price reductions, or any time you need to reach a crowd quickly.
+A blast sends one email to a whole list of contacts at once. Use it for a new listing, a price reduction, a market update, or any time the same words need to reach a lot of people today.
 
-<Warning>
-  **Email works out of the box. Texting has to be switched on first.**
+Each person gets their own individual email with their own name filled in. It is not one message with everybody on the To line.
 
-  Sending texts requires a **one-time carrier registration**, under **Settings > Phone > Texting (SMS)**. This is the carriers' requirement for business messaging, not ours, and until it is done your texts will not deliver.
+<Note>
+  **Blasts are email only today.** Text blasts are not available yet. To text one person, use the text box on their contact.
+</Note>
 
-  Texting is a paid add-on. Calling is included.
-</Warning>
-
-## Send an Email Blast
+## Send a blast
 
 <Steps>
-  <Step title="Open the New Blast form">
-    Go to **Marketing Blasts** in the left sidebar.
-  </Step>
-  <Step title="Choose Email">
-    Select **Email** as the blast type.
+  <Step title="Open Marketing Blasts">
+    In the left sidebar, go to **Marketing → Marketing Blasts**. The page is titled **New blast**.
   </Step>
   <Step title="Pick who it goes to">
-    Choose a saved contact list from **Send to**. Everyone on that list receives the message.
+    Under **Send to**, choose **All contacts**, one of the built-in lists, or one of your own saved lists. The number of people in it shows beside the picker. See [Who It Goes To](/marketing/audiences).
   </Step>
-  <Step title="Write your message">
-    Enter a **Subject** line, then write your email body in the editor below. Keep the subject under 60 characters so it displays fully in most inboxes.
+  <Step title="Click Compose email">
+    This opens the same email composer you get when you select contacts and click **Email**: templates, merge fields, your signature, and an optional follow-up sequence.
   </Step>
-  <Step title="Send or schedule">
-    Click **Send** to deliver immediately, or click **Schedule** to pick a future date and time.
+  <Step title="Write it">
+    Pick a template with **Choose a template**, or write a subject and body. The preview shows how the email arrives for the first person on the list.
+  </Step>
+  <Step title="Send yourself a test">
+    Click **Send test email** and read it in your own inbox.
+  </Step>
+  <Step title="Send">
+    Click **Send to** followed by the number of people.
   </Step>
 </Steps>
 
-## Merge tags
+## What happens after you press Send
 
-Merge tags use **double curly braces**. `{{first_name}}` works; `{first_name}` does not, and it will send exactly as typed to everyone on your list.
+The composer closes and a small tracker appears in the corner of the screen. It counts the emails as they go, and you can keep working anywhere in CRE Fuel while it runs.
+
+<Warning>
+  Keep the browser tab open until the tracker finishes. Do not close or reload it. Your browser will ask before it lets you leave, because emails that have not gone out yet will not be sent.
+</Warning>
+
+When it is done, the tracker shows how many were sent. If any did not go, it lists the names so you can email those people from their contact card.
+
+You can run one blast at a time. If you start a second while the first is still sending, CRE Fuel asks you to wait.
+
+## Limits to know
+
+- **500 people per blast.** If the list is bigger, the page tells you, and the blast goes to the first 500. To reach everyone, split the list into smaller lists.
+- **Contacts with no email address are skipped** automatically.
+- **There is no scheduling.** A blast sends when you press Send.
+
+## Merge fields
+
+Merge fields fill in for each person when the email sends. The easiest way to add one is **+ Insert field…** above the body, which lists every field. In that list, a row ending in "fills itself" is filled for you. A row ending in "fill in manually" is a placeholder you replace before sending.
+
+If you type them by hand, merge fields use **double curly braces**. `{{first_name}}` works. `{first_name}` does not, and it will send exactly as typed to everyone on your list.
 
 **About the contact:**
 
@@ -44,42 +65,33 @@ Merge tags use **double curly braces**. `{{first_name}}` works; `{first_name}` d
 
 **About you**, so a template can be reused across a team without rewriting the sign-off:
 
-`{{your_first_name}}` · `{{your_brokerage}}` · `{{your_email}}` · `{{your_market}}`
+`{{your_name}}` · `{{your_first_name}}` · `{{your_brokerage}}` · `{{your_market}}` · `{{your_phone}}` · `{{your_email}}`
+
+<Note>
+  Placeholders in square brackets, such as `[Property Address]`, cannot differ per person. Whatever you type in their place goes to everyone, and CRE Fuel will not send while one is still unfilled.
+</Note>
 
 <Tip>
-  Always send yourself a test before the real thing. It is the only way to catch a merge tag that did not fill in, and an email that opens "Hi ," is worse than one with no name at all.
+  Always send yourself a test before the real thing. It is the fastest way to catch a field that did not fill in.
 </Tip>
 
-<Info>
-  CRE Fuel automatically appends an unsubscribe link to every email blast. Contacts who click it are removed from future emails so you stay compliant without any extra work.
-</Info>
+## Unsubscribe link
 
----
+CRE Fuel adds an unsubscribe link to the bottom of every blast. It reads "Unsubscribe from these emails". You do not have to add one yourself, and a blast cannot be sent without it.
 
-## Send a Text Blast
+Emails you write to one person from the composer never carry this link.
 
-<Steps>
-  <Step title="Open the New Blast form">
-    Go to **Marketing Blasts** in the left sidebar.
-  </Step>
-  <Step title="Choose Text">
-    Select **Text** as the blast type.
-  </Step>
-  <Step title="Pick who it goes to">
-    Choose a saved contact list from **Send to**. Only contacts with a mobile number on file will receive it.
-  </Step>
-  <Step title="Write your message">
-    Type your message in the text field. Stay under 160 characters to send as a single SMS and avoid split messages.
-  </Step>
-  <Step title="Send">
-    Click **Send** to deliver immediately.
-  </Step>
-</Steps>
+## Blasts and your call cadence
 
-<Warning>
-  Text blasts only go to contacts who have a mobile phone number saved on their contact record. If a contact is missing that field, they will be skipped. Check the recipient count before sending to spot any gaps.
-</Warning>
+A blast does not reset the clock on a contact's [call cadence](/calling-texting/cadences). It went to a list, so it does not count as you reaching out to that person.
 
-<Info>
-  CRE Fuel automatically appends STOP opt-out instructions to every text blast. Contacts who reply STOP are unsubscribed from future texts right away.
-</Info>
+## Related
+
+<CardGroup cols={2}>
+  <Card title="Email Templates" href="/marketing/email-templates">
+    Build the templates you send as blasts.
+  </Card>
+  <Card title="Campaigns" href="/marketing/nurture-campaigns">
+    For a sequence of messages over time, rather than one send.
+  </Card>
+</CardGroup>

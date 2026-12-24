@@ -13,8 +13,8 @@ Your contacts are the foundation of everything you do in CRE Fuel. Every person 
 | **Name** | First and last name of the contact |
 | **Phones** | You can hold more than one, each labelled **Mobile**, **Work**, **Home**, or a label you type yourself |
 | **Email** | Used for campaigns and direct email |
-| **Company** | The firm or ownership entity they represent |
-| **Contact Type** | What this person *is* to your business: Buyer, Investor, Owner User, Developer, and so on |
+| **Company** | The firm or ownership entity they represent. Someone with several companies can hold them all: see below |
+| **Contact Type** | What this person *is* to your business: Buyer, Investor, Owner User, Developer, and so on. One person can hold more than one |
 | **Vendor Type** | For service providers rather than principals: title company, attorney, lender, contractor, property management |
 | **Asset Type** | The asset classes they buy, sell, or lease. A buyer can have several, with one marked primary |
 | **Addresses** | Each labelled **Work**, **Home**, **Investment**, or a custom label |
@@ -35,6 +35,34 @@ Your contacts are the foundation of everything you do in CRE Fuel. Every person 
   A few tags beginning with `sys-` are managed by CRE Fuel to mirror your dropdown selections. They are hidden from you on purpose. Leave them alone and let the dropdowns drive them.
 </Warning>
 
+## Working on a Contact
+
+Click a name in the Contacts list and the contact opens on top of the list. Close it with the X or <kbd>Esc</kbd>. Clicking outside it does not close it, so you cannot lose your place by accident.
+
+### Previous and Next
+
+A contact opened from the list has **Previous** and **Next** buttons pinned to its top, with a counter such as `3 of 339`. Use them to work a list one person at a time without closing the contact and finding your place again. The <kbd>←</kbd> and <kbd>→</kbd> keys do the same, as long as you are not typing in a box. Stepping past the end of a page turns the page for you.
+
+### More Than One Company
+
+A contact has one main company. If they own several, open the **Company** card and click **Add another company**. The extra ones are listed under **Also owns**. Removing one only unlinks it from this contact. The company record itself is kept.
+
+### Adding a Contact Type, Vendor Type, or Lead Source
+
+Open the dropdown and look at the bottom of the list. **＋ Add new type…** (or **＋ Add new source…** for Lead Source) stays pinned there, so you do not have to scroll to find it. What you add is saved to the list for every contact after this one.
+
+### Properties They Asked About
+
+On the **Properties** card, **Inquired** shows the first two addresses, most recent first, each with the month it happened, for example `Inquired Jan 2021`. Click **See 3 more** (with your own count) to open the rest in place.
+
+### Shared With
+
+On a team, **Shared with** near the top of the contact lets more than one teammate work the same person. Click **Share** and pick a teammate. A teammate who normally sees only their own contacts can then see and work this one too, without seeing the rest of your book. Click the X on a name to stop sharing. See [Team](/settings/team).
+
+<Note>
+  Buyers are tagged `buyer-cash` or `buyer-finance`. The older `vip-buyer` and `90-day-buyer` tags are retired. If you type one, CRE Fuel saves the current tag in its place.
+</Note>
+
 ## Explore the Contacts Section
 
 <CardGroup cols={2}>
@@ -44,10 +72,19 @@ Your contacts are the foundation of everything you do in CRE Fuel. Every person 
   <Card title="Tags and Lists" icon="tags" href="/contacts/tags-and-lists">
     Label your contacts and filter them into targeted groups.
   </Card>
+  <Card title="Filters" icon="list-check" href="/contacts/filters">
+    Stack filters to build any list: by tag, last conversation, follow-up, or deal price.
+  </Card>
+  <Card title="Bulk Actions and Export" icon="gear" href="/contacts/bulk-actions-and-export">
+    Select a whole list, then edit, export, or delete it in one pass.
+  </Card>
   <Card title="Duplicates" icon="copy" href="/contacts/duplicates">
     Find and merge duplicate records to keep your list clean.
   </Card>
   <Card title="Spreadsheet Import" icon="file-spreadsheet" href="/contacts/import-from-spreadsheet">
     Bring in a large contact list from Excel or Google Sheets.
+  </Card>
+  <Card title="Notifications Bell" icon="bolt" href="/contacts/notifications">
+    What rings the bell, and how to get alerts when a contact emails you.
   </Card>
 </CardGroup>

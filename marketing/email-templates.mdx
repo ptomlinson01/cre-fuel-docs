@@ -1,0 +1,126 @@
+---
+title: "Email Templates: Build, Organize, Archive and Lock"
+sidebarTitle: "Email Templates"
+description: "Manage every template the email composer offers. Create and edit them, file them into categories, archive the ones you no longer use, and lock the ones nobody should overwrite."
+---
+
+Your email templates live in one library, shared by your whole team. You pick from it in the email composer, and you manage it in **Settings → Email → Email Templates**.
+
+## Create a template
+
+<Steps>
+  <Step title="Open the library">
+    Go to **Settings → Email → Email Templates** and click **New template**.
+  </Step>
+  <Step title="Name it and file it">
+    Fill in **Name** and **Category**. Click the Category box to see your existing categories. To start a new one, choose **+ New category** at the top of the list and type the name.
+  </Step>
+  <Step title="Write it">
+    Fill in **Subject** and **Body**. Use the **Insert** row above the body to drop in fields and links (see below).
+  </Step>
+  <Step title="Save">
+    Click **Create template**. A template needs a name and a body before it can be saved.
+  </Step>
+</Steps>
+
+To change a template later, click its name in the list (or the pencil beside it), make your edits and click **Save changes**.
+
+<Tip>
+  You can also save a template without leaving an email. Write the email in the composer, then click **Save as template** under the body. When you started from a template, you get two choices side by side: **Update** (replaces that template) and **Save as new template** (keeps the original and makes a second one).
+</Tip>
+
+## Insert fields, links and placeholders
+
+The **Insert** row has three tools:
+
+- **+ Insert field…** opens a list of everything you can drop into the body.
+- **Link** turns the text you highlighted into a link, or inserts a link you paste.
+- **My links** (or **Add a link** if you have none yet) opens your saved links in a new tab, so your draft is not lost.
+
+Every row in the Insert field list reads the same way: the name in capitals, then who fills it in.
+
+| The row ends with | What it means |
+|---|---|
+| **fills itself** | CRE Fuel fills it for each person when the email sends. Examples: FIRST NAME, COMPANY, YOUR FIRST NAME, YOUR BROKERAGE. |
+| **my link** | One of your own saved links. |
+| **fill in manually** | A placeholder in square brackets, such as PROPERTY ADDRESS or PRICE. You replace it yourself before sending. |
+
+Need a placeholder that is not on the list? Choose **+ New placeholder (name your own)…**, give it a name, and it goes in as square brackets in capitals.
+
+<Note>
+  Placeholders show in capitals and in orange while you write, so one cannot pass for finished text. CRE Fuel will not send an email while a placeholder is still in it.
+</Note>
+
+## Add follow-ups to a template
+
+Tick **Save a drip-sequence with this template** in the editor to attach follow-up emails. The template itself is email 1. You can add up to 4 follow-ups, each with its own wait ("Wait 3 days after the first email, if no reply"), subject and body. **Copy email 1** copies the first email into a follow-up so you can tweak it.
+
+The follow-ups load on their own whenever someone picks the template. A reply from the contact stops the rest.
+
+In the library, templates with follow-ups carry a **Drip** badge with the number of follow-ups. Click **Drip only** above the list to see just those.
+
+## Your work is backed up while you type
+
+- Clicking outside the editor does not close it.
+- **X** and **Cancel** ask before throwing away edits: **Discard** or **Keep editing**.
+- Every edit is backed up in your browser. The editor shows "Draft backed up on this device."
+- If you leave before saving, the page lists your work under **Unfinished templates on this device**. Click **Resume** to pick it up, or **Discard** to drop it.
+
+<Warning>
+  The backup lives in the browser you were using. An unfinished template started on your office computer will not appear on your laptop.
+</Warning>
+
+## Categories
+
+Templates are grouped by category.
+
+- **Rename a category:** hover over the category name, click the pencil, type the new name and click **Save**. Every template in it moves with it.
+- **Move one template:** open it and change **Category**.
+- **Move several at once:** tick them, click **Move** in the bar at the bottom, choose a category under **Move to** (or **New category…**), then click **Move**.
+
+If you type a category name that matches an existing one except for capital letters, CRE Fuel files the template under the existing category. You will not end up with "Lead Follow-Up" and "LEAD FOLLOW-UP" side by side.
+
+## Archive, restore and delete
+
+The switch above the list has two sides: **Active** and **Archived**. It swaps the list. Active shows the templates the composer offers. Archived shows only the ones you have put away.
+
+| You want to | Do this |
+|---|---|
+| Put a template away | In **Active**, click the archive icon on its row, then **Hide**. It leaves the composer and moves to **Archived**. |
+| Bring one back | In **Archived**, click **Restore** on its row. |
+| Remove one for good | Archive it first. Then, in **Archived**, click the trash icon and **Delete permanently**. |
+
+<Warning>
+  Permanent delete cannot be undone, and it is only offered in the **Archived** list. Archive is the safe step: you can always restore. Only admins can delete permanently.
+</Warning>
+
+## Work on several templates at once
+
+Tick the checkbox on any row, or the checkbox beside a category name to select everything in it. A bar appears at the bottom of the screen with the number selected and these buttons:
+
+| Button | What it does | Who sees it |
+|---|---|---|
+| **Lock** / **Unlock** | Locks or unlocks every selected template | Admins |
+| **Move** | Moves them to another category | Everyone |
+| **Archive** | Puts them away (shown in the Active list) | Everyone |
+| **Restore** | Brings them back (shown in the Archived list) | Everyone |
+| **Delete** | Deletes them permanently (Archived list only) | Admins |
+
+Click the **X** at the end of the bar to clear the selection.
+
+## Lock a template
+
+An admin can lock a template with the padlock on its row. A locked template shows a **Locked** badge and nobody can overwrite it. Teammates can still use it, and can save their own version with **Save as new template** in the composer.
+
+A locked template also stays put when you move a group to another category. The page tells you how many were left behind. Unlock them, then move them.
+
+## Related
+
+<CardGroup cols={2}>
+  <Card title="Sending email" href="/marketing/sending-email">
+    Use a template in the composer and choose how your email goes out.
+  </Card>
+  <Card title="Blasts" href="/marketing/email-and-text-blasts">
+    Send one template to a whole list.
+  </Card>
+</CardGroup>

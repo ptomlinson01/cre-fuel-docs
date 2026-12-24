@@ -1,0 +1,133 @@
+---
+title: "Sending Email from CRE Fuel"
+sidebarTitle: "Sending Email"
+description: "How the email composer sends, how to send from your own Outlook or Gmail instead, how to keep a copy of what you send, and how to email several contacts at once."
+---
+
+CRE Fuel has an email composer built in. You write the email on the contact, pick a template if you want one, and press Send. The email goes out under your name with your signature, and it is saved on the contact's timeline.
+
+There is nothing to connect. When someone replies, the reply comes to your normal inbox like any other email.
+
+## Tell CRE Fuel which email you use
+
+<Steps>
+  <Step title="Open Email Program">
+    Go to **Settings → Email → Email Program**.
+  </Step>
+  <Step title="Pick Outlook or Gmail">
+    Under **What email program do you use?**, click **Outlook** or **Gmail**. It saves the moment you click, and the page shows **Saved.**
+  </Step>
+</Steps>
+
+The **CRE Fuel Composer** at the top of that page is marked **Included**. It is not a choice. Everyone has it, with saved templates, merge fields, your signature, and every email logged to the contact's timeline.
+
+Your pick tells the composer which mail app to name and open when you choose to send from your own mailbox (next section).
+
+<Note>
+  The one difference from your own mail app: emails you send from CRE Fuel do not show up in your Outlook or Gmail Sent folder. The sent copy is always on the contact's timeline. If you also want one in your own mailbox, use **Keep a copy in your inbox** below.
+</Note>
+
+## Send from your own Outlook or Gmail instead
+
+You can still write the email in CRE Fuel, with your templates, and have it go out from your own mailbox.
+
+**For one email.** Next to the Send button is a small chip that reads **Sending via CRE Fuel** with **switch to Outlook** (or **switch to Gmail**) beside it. Click it. Under **Send this email with**, choose **Switch to Outlook** (marked "just this email"). Your mail app opens with the subject, body and To, Cc and Bcc carried over. Press Send there.
+
+**Every time.** In the same menu, choose **Always send from Outlook** (or Gmail). Or tick **Send my emails from my own Outlook instead** on **Settings → Email → Email Program**. This setting applies to the browser you are in, so set it on each computer you use.
+
+**Then tell CRE Fuel you sent it.** When you come back, the composer shows a button that starts with **I sent it**. Click it and the email is saved on the contact's timeline. CRE Fuel cannot see your mailbox, so it only logs the email when you confirm it. Click **Not yet** to keep the draft without logging anything.
+
+To go back, open the chip and choose **Go back to CRE Fuel**.
+
+<Tip>
+  If the chip names the wrong mail app, click **Not your mail app? Change the default** at the bottom of its menu. It takes you to Email Program, where you pick the right one.
+</Tip>
+
+<Warning>
+  On a Mac, switching to Outlook opens your default mail app, which is Apple Mail unless you have changed it. If the wrong app opens: Apple Mail → Settings → General → "Default email reader" → Outlook.
+</Warning>
+
+## Keep a copy in your inbox
+
+On **Settings → Email → Email Program**, once you have picked Outlook or Gmail, the **Keep a copy in your inbox** card appears.
+
+Tick **Blind-copy me on every email I send**. You get a copy of each email in your own inbox, where you can search it like any other email.
+
+- It is a BCC, so the person you are writing to never sees it.
+- It is yours alone. It does not copy anyone else on your team.
+- Automated campaign and follow-up emails are not included.
+- Under **Send the copy to**, leave the box blank to use the address on your login, or type the mailbox you actually work out of.
+
+## Copy someone on every email your team sends
+
+If one person, such as an assistant or a team manager, should be copied on every email, an admin can set that once instead of everyone typing the address each time.
+
+<Steps>
+  <Step title="Open Email Program">
+    Go to **Settings → Email → Email Program** and find the **Copy someone on every email** card. Only admins see this card.
+  </Step>
+  <Step title="Enter the address">
+    Type it under **Always Cc**. It saves when you click away or press Enter.
+  </Step>
+  <Step title="Skip the person being copied">
+    Under **Don't copy emails sent by**, tick the person the address belongs to, so they are not copied on their own emails.
+  </Step>
+</Steps>
+
+What to know:
+
+- It is added as a **Cc**, so the person you are writing to can see it.
+- It applies to every email you or anyone on your team sends to a contact.
+- The composer shows it under the recipients: "Cc: name@yourdomain.com, copied on every email".
+- Bulk emails and automated campaign and follow-up emails are not copied.
+- To turn it off, clear the **Always Cc** box.
+
+<Note>
+  This is different from **Keep a copy in your inbox**. That one is a hidden copy to yourself, for your emails only. This one is a visible Cc to one address, on the whole team's emails. Both can be on at once.
+</Note>
+
+## Email several contacts at once
+
+<Steps>
+  <Step title="Select the contacts">
+    On the Contacts screen, tick the people you want, then click **Email** in the bar that appears.
+  </Step>
+  <Step title="Write it">
+    Pick a template with **Choose a template**, or write the email. Each person gets their own individual email, not a group message. Fields that fill themselves, such as first name, are filled per person.
+  </Step>
+  <Step title="Check it">
+    The preview shows how it arrives for the first person. Anything still in orange needs filling in. Whatever you type there goes to everyone. Use **Send test email** to send yourself a copy first.
+  </Step>
+  <Step title="Send">
+    Click **Send to** followed by the number of people.
+  </Step>
+</Steps>
+
+**It keeps sending after the composer closes.** A small tracker sits in the corner of the screen and counts the emails as they go ("Sending 12 of 151"). You can keep working anywhere in CRE Fuel while it runs.
+
+<Warning>
+  Do not close or reload the browser tab until the tracker finishes. Your browser will ask before it lets you leave. Emails that had not gone out yet will not be sent if the tab closes.
+</Warning>
+
+When it finishes, the tracker shows how many were sent. If any did not go, it names them so you can email those people again from their contact card.
+
+A few rules:
+
+- Selected contacts with no email address are skipped.
+- One bulk email at a time. If you start a second while the first is still going, CRE Fuel asks you to wait for it to finish.
+- Every bulk email carries an unsubscribe link at the bottom. Emails you send to one person never do.
+- You can tick **Add drip-sequence** to give every recipient the same follow-up emails, sent on their own until they reply.
+- A bulk email does not reset the clock on your [call cadence](/calling-texting/cadences). It was sent to a list, not written to that person.
+
+To send to a whole saved list instead of ticking contacts, use [Marketing Blasts](/marketing/email-and-text-blasts).
+
+## Related
+
+<CardGroup cols={2}>
+  <Card title="Email Templates" href="/marketing/email-templates">
+    Build and organize the templates the composer offers.
+  </Card>
+  <Card title="Campaigns" href="/marketing/nurture-campaigns">
+    Automatic email sequences that run over months or years.
+  </Card>
+</CardGroup>

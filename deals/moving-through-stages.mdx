@@ -18,24 +18,30 @@ Every pipeline starts with the same four stages, on purpose. Sellers, Buyers and
 | **Closed / Won** | The transaction completed. This is the one that counts. |
 
 <Warning>
-  **Winning the listing is not a Won.** Taking a listing moves the deal to **Active**, not to Closed/Won. Won means the transaction closed and there is commission to record.
+  **Winning the listing is not a Won.** Taking a listing moves the deal to **Active**, not to Closed / Won. Won means the transaction closed and there is commission to record.
 
   This is the single most common way a pipeline starts lying to you. Mark listings as Won and your close rate, your production numbers, and your Scorecard all overstate the year.
 </Warning>
 
 ## Add your own steps
 
-Four stages is where you start, not a limit. If you work in more steps, like a tour or a due diligence period, the account owner can add them in **Settings > Customization > Pipelines**. Each new stage says what it **counts as** (New, Active or Under Contract), so your numbers, Leads and deal cards keep working no matter what you call it. See [Pipelines settings](/settings/pipelines).
+Four stages is where you start, not a limit. If you work in more steps, like a tour or a due diligence period, the account owner can add them in **Settings → Customization → Pipelines**. Each new stage says what it **counts as** (New, Active or Under Contract), so your numbers, Leads and deal cards keep working no matter what you call it. See [Pipelines settings](/settings/pipelines).
 
 ## Move a deal
 
-The board is columns you drag between. Grab the card and drop it in the next column, and the stage updates.
+Go to **Deals → Pipelines**. The board is columns you drag between. Grab the card and drop it in the next column, and the stage updates.
 
-The list view is the same deals in a different head: **the list is for working, the board is for seeing.**
+You can also open the deal and change its stage from the dropdown on the card, or tap the **Next step to advance** button when it shows.
+
+**Deals → Leads & Deals** is the same deals as a list: **the list is for working, the board is for seeing.**
 
 <Note>
-  A deal does not have to walk every stage. A transaction you are recording after the fact can go straight to Closed/Won without passing through New, Active and Under Contract.
+  A deal does not have to walk every stage. A transaction you are recording after the fact can go straight to Closed / Won without passing through New, Active and Under Contract.
 </Note>
+
+## Listings move to Active on their own
+
+When you set a property's listing status to **On market**, its card is added to your seller pipeline in Active, or moved up from New. Off-market listings are left off the board. See [Sellers and Buyers](/deals/sellers-and-buyers).
 
 ## Going under contract: when did escrow open?
 
@@ -51,6 +57,29 @@ The date shows on the deal card as **Opened** (or **Drafted** on a lease), next 
 
 Why it matters: your escrow checklist, the Offers Accepted number on your Verdict, and your Deal Funnel all date the deal from this, not from the day you happened to drag the card. Leave it blank and they fall back to the day the deal moved.
 
+## The escrow checklist
+
+A **sale** that goes under contract gets a list of to-dos, each due so many days after escrow opens, before due diligence ends, or before closing. Move one of the deal's dates and its open to-dos move with it. Leases do not get a checklist.
+
+- **Where you see them:** open the deal and look under **To-dos for this deal**. They are also on your **Calls & Tasks** page.
+- **Worded for your side:** each task is written twice. A deal where you represent the seller gets the seller wording, and a deal where you represent the buyer gets the buyer wording. For example, the seller side reads "seller to provide the buyer's due-diligence items" and the buyer side reads "confirm we received the seller's due-diligence items".
+- **The last step is your paycheck:** five days after closing, the list asks whether the paycheck is in and reminds you to log it on the deal card.
+- **Change the list:** the account owner can add, reword, retime or remove tasks in **Settings → Customization → Escrow Checklist**. Use the **Representing the seller** and **Representing the buyer** switch there to edit either wording.
+
+## Closing a deal
+
+Moving a deal into **Closed / Won** opens the closing form. CRE Fuel asks for the property, the commission and the close date before the deal is marked won. See [Closing and Commissions](/deals/closing-and-commissions) for the full walkthrough.
+
+A deal marked won always ends up in the Closed / Won column, whichever way you won it: dragging the card, pressing **Won** on the deal, or logging its paycheck.
+
 <Note>
-  Moving a deal to **Closed** triggers the commission entry step. CRE Fuel will prompt you to fill in closing details before the deal is marked complete. See [Closing and Commissions](/deals/closing-and-commissions) for the full walkthrough.
+  If a deal is already won but still sitting in an older column, just drag it to Closed / Won. It moves without asking you for the closing details a second time.
 </Note>
+
+## When a deal dies
+
+Drag the card to the **Lost** column at the end of the board, or open the deal and press **Lost**. CRE Fuel asks for a **Loss reason**: Price, Timing, Not selling, Other broker, No response or Other. Pick one and click **Mark Closed Lost**.
+
+The reason is saved on the deal. To see the pattern, go to **Deals → Leads & Deals** and set **Status** to **Lost**. A **Why these were lost** strip shows how many deals were lost for each reason. Deals lost before reasons were saved show as "No reason given".
+
+**Abandoned** is the other way out, for a lead that simply went nowhere. It does not ask for a reason. To bring a lost or abandoned deal back, open it and press **Open** in the same row of buttons.

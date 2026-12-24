@@ -1,0 +1,111 @@
+---
+title: "Connect Your AI: Use Claude or Grok with CRE Fuel"
+sidebarTitle: "Connect Your AI"
+description: "Add CRE Fuel to your own Claude or Grok so you can ask about your contacts, deals, tasks, and properties, add records, and draft texts and emails."
+---
+
+Connect Your AI lets you ask **Claude** or **Grok** about your CRE Fuel contacts, deals, tasks, and properties, and see who texted you back. It can also add contacts, tags, tasks, and notes for you, log your calls, save a set of contacts as a list, and export a list for Mojo.
+
+It can **draft** texts and emails, including a bulk email from one of your saved templates, but it never sends them. It gives you a link, you open it, and you press Send in CRE Fuel.
+
+<Warning>
+  **This is not open to every account yet.** We are testing it with a few brokers first. If your account is not in the test, you will not see the **Connect Your AI** card under **Settings → Integrations**, and the page says it is not open for your account yet. Want in early? Ask us through **Support** in the menu behind your initials.
+</Warning>
+
+## Before you start
+
+- Go to **Settings → Integrations → Connect Your AI**.
+- Keep that CRE Fuel tab open, on the computer and browser you are setting up. Near the end your AI asks you to sign in to CRE Fuel. Because you are already signed in, you just click **Allow**.
+- Setup takes about 3 minutes. Read each step before you click.
+
+The page shows **Your connection link** with a **Copy** button, then asks **Which AI do you use?** Click **Claude** or **Grok** to show the steps for that one.
+
+## Set up Claude
+
+You add CRE Fuel inside Claude, not inside CRE Fuel. Do it once, on a computer.
+
+The fastest way is the **Add CRE Fuel to Claude** button on the page. It opens Claude with CRE Fuel filled in. Sign in to Claude if it asks, then jump to step 4.
+
+<Steps>
+  <Step title="Sign in to Claude">
+    Go to **claude.ai** in your browser and sign in.
+  </Step>
+  <Step title="Open the connector form">
+    In Claude, open **Settings → Connectors → Add custom connector**.
+  </Step>
+  <Step title="Name it and paste the link">
+    Name it **CRE Fuel** and paste your connection link.
+  </Step>
+  <Step title="Choose how it signs in">
+    Choose **Sign in now** and **Register automatically**. Leave headers and Advanced alone.
+  </Step>
+  <Step title="Connect and allow">
+    Click **Connect**. A CRE Fuel sign-in window opens. Sign in like normal and click **Allow**.
+  </Step>
+</Steps>
+
+After that it is in the Claude phone app too.
+
+## Set up Grok
+
+You need the free **Grok Bot** app. If you do not have it, the page in step 1 has the download.
+
+<Steps>
+  <Step title="Add the CRE Fuel Bot">
+    On the CRE Fuel page, click **Add CRE Fuel Bot to Grok**, then click **Add to Grok Bot** on the page that opens. It already knows how to work in your CRE Fuel.
+  </Step>
+  <Step title="Connect your CRE Fuel account">
+    Step 1 only adds the bot. It cannot see your account yet. On the CRE Fuel page, click **Copy** next to the sentence shown in this step, open CRE Fuel Bot in Grok, paste it into the chat, and press Enter.
+  </Step>
+  <Step title="Approve it">
+    Grok shows the name and link. Check it says **app.crefuel.co** and click **Add it**. Then click **Authorize**. A CRE Fuel window opens. Click **Allow** (sign in first if it asks).
+  </Step>
+  <Step title="Try it">
+    Ask CRE Fuel Bot "Who should I call today?" If it answers with your contacts, you are set.
+  </Step>
+  <Step title="Optional: add the logo">
+    Click **Download logo** further down the CRE Fuel page and upload it as the bot's picture.
+  </Step>
+</Steps>
+
+Later, you will find the connection under **Settings → Plugins → Yours** in Grok. If it ever stops working, remove it there and repeat steps 2 and 3.
+
+## Recommended: make a CRE Fuel assistant
+
+Give CRE Fuel its own assistant, so it stays focused and never mixes in your other apps.
+
+- **Claude:** make a **Project**, turn on only the CRE Fuel connector, and paste in the instructions from the page. Click **Copy instructions** to copy them.
+- **Grok:** the CRE Fuel Bot already includes them.
+
+Use **Download logo** to give your assistant the CRE Fuel flame as its picture, so it is easy to spot.
+
+## Things to ask
+
+- "Who should I call today?"
+- "Did anyone text back after my blast? Who still needs a reply?"
+- "Add Kay Rivera, 602-555-0134, and remind me to call her Friday."
+- "Draft a text to [a contact's name] about the Mesa listing."
+- "Show me my hot sellers."
+- "What tasks are due this week?"
+- "What's the latest on [a contact's name]?"
+- "Pull up everything on [a property address]."
+
+## If it gets stuck
+
+<AccordionGroup>
+  <Accordion title="The bot answers but knows nothing about my account">
+    You added the bot (step 1) but did not connect your account (steps 2 and 3). Do those now.
+  </Accordion>
+  <Accordion title="It sends me to a sign-in page that will not take me">
+    Sign in at app.crefuel.co in that same browser first, then click **Authorize** again.
+  </Accordion>
+  <Accordion title="Connect just spins, then asks again">
+    Your browser blocked the sign-in window. Look for a blocked-popup icon at the right end of the address bar, allow popups for your AI app, and click **Connect** again. Also check your other tabs.
+  </Accordion>
+  <Accordion title="Claude says it could not verify my browser">
+    That is Claude's own sign-in check. Turn off a VPN or ad blocker, or try a private window or Chrome.
+  </Accordion>
+  <Accordion title="My AI says it found nothing">
+    It only sees what is in your CRE Fuel. If your contacts are not loaded yet, there is nothing for it to read.
+  </Accordion>
+</AccordionGroup>

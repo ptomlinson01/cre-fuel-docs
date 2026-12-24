@@ -1,7 +1,7 @@
 ---
 title: "Track Every Suite in a Building with a Rent Roll"
 sidebarTitle: "Rent Roll"
-description: "Add the suites in a multi-tenant building — who is in them, what they pay, and when their leases end — so expiring leases and empty space find you instead of the other way round."
+description: "Add the suites in a multi-tenant building: who is in them, what they pay, and when their leases end. Then expiring leases and empty space find you instead of the other way round."
 ---
 
 A rent roll is the list of every leasable space in a building: the suite number, the tenant, the square footage, the rent, and the dates the lease runs between. If you handle landlord work, it is the document you already keep, and it is usually in a spreadsheet or a PDF from the management company.
@@ -15,29 +15,35 @@ The dates on a rent roll are the whole point. **A lease expiring in nine months 
 Once the roll is in, those dates feed **Properties > Available spaces**, which gathers every empty and soon-to-be-empty space across all your buildings into one list.
 
 <Info>
-  Most brokers who use this run under 20 buildings and add one or two a month. At around 15 suites a building, entering one is a few minutes of typing — usually done once by whoever handles admin, and everyone on the team sees the result.
+  Most brokers who use this run under 20 buildings and add one or two a month. At around 15 suites a building, entering one is a few minutes of typing. It is usually done once by whoever handles admin, and everyone on the team sees the result.
 </Info>
 
 ## Add a rent roll
 
-Open the property, find the **Rent Roll** card, and click **Add a rent roll**. There are two ways in, and you can mix them freely.
+Open the property and click **Add a rent roll**. There are two ways in, and you can mix them freely.
 
 ### Load the spreadsheet you were sent
 
-If the management company sent you a rent roll, use it. Click **Choose a spreadsheet** and pick the `.xlsx` or `.csv`, or copy the rows straight out of Excel and paste them into the box.
+If the management company sent you a rent roll, use it. Click **Choose a spreadsheet** and pick the `.xlsx` or `.csv`, or copy the rows straight out of Excel, paste them into the box, and click **Read it**.
 
-**Use a spreadsheet if you can.** PDF rent rolls are not accepted — see [About PDFs](#about-pdfs) below for what to do when that is all you were sent.
+**Use a spreadsheet if you can.** PDF rent rolls are not accepted. See [About PDFs](#about-pdfs) below for what to do when that is all you were sent.
 
-Include the heading row. CRE Fuel does not go by the column names — those are unreliable, and on real rolls two different columns are sometimes labelled the same thing — but it uses them to narrow down where to look, and then checks its reading against the arithmetic on the page.
+<Note>
+  **Older Excel files (`.xls`) cannot be read yet.** CRE Fuel tells you so when you pick one. In Excel, choose **File > Save As > Excel Workbook (.xlsx)** and upload that, or copy the rows and paste them into the box.
+</Note>
+
+Include the heading row. CRE Fuel does not rely on the column names alone. They are unreliable, and on real rolls two different columns are sometimes labelled the same thing. It uses them to narrow down where to look, and then checks its reading against the arithmetic on the page.
+
+A roll somebody built by hand reads too. Headings such as **Sq.Ft.**, **Comm.** and **Terminate** are recognised, and suite numbers typed as plain numbers keep their label.
 
 **Nothing is saved until you accept.** You get a summary first:
 
 > 3 new · 4 changed · 8 unchanged
 
-along with anything worth a second look, such as a row where the rent and the per-square-foot figure do not agree with each other.
+along with anything worth a second look, under **Worth a look**, such as a row where the rent and the per-square-foot figure do not agree with each other.
 
 <Warning>
-  Accepting **never deletes** a space. If a suite is missing from the new roll, CRE Fuel lists it and leaves it alone rather than removing it — management rolls are sometimes filtered, and a suite falling off one export is not a good enough reason to delete it. Remove it yourself if it really is gone.
+  Accepting **never deletes** a space. If a suite is missing from the new roll, CRE Fuel lists it and leaves it alone rather than removing it. Management rolls are sometimes filtered, and a suite falling off one export is not a good enough reason to delete it. Remove it yourself if it really is gone.
 </Warning>
 
 ### Or type them in
@@ -48,11 +54,20 @@ Click **Add a space**, fill in the row, and repeat for each suite. At around 15 
 
 ### Keeping it up to date from a new roll
 
-When the next roll arrives, open the card and click **Load an updated roll**. CRE Fuel matches on the unit number and shows you only what moved — the rents that stepped, the tenant who left, the suite that came free. Accept it and the building is current.
+When the next roll arrives, open the card and click **Load an updated roll**. CRE Fuel matches on the unit number and shows you only what moved: the rents that stepped, the tenant who left, the suite that came free. Accept it and the building is current.
 
 <Info>
   A tenant who has taken an extra suite is recognised as the same space growing, not as one space disappearing and another appearing.
 </Info>
+
+### Deposits, options and rent increases
+
+Some rolls list extra detail in blocks under the totals, one line per tenant. CRE Fuel reads those too:
+
+- A **Security Deposits** block fills in each lease's **Security deposit**. If that block has an **Options** column, the wording is saved in the lease's **Notes**, starting with "Options:".
+- A **Rent Increases** block is read as that lease's scheduled rent increases. Increases stated per square foot are worked out against the suite's size.
+
+Each line is matched to its lease by the tenant's name. If a name could mean more than one lease, or none, CRE Fuel does not guess. It tells you which line it could not place, and you can type that one in.
 
 ## About PDFs
 
@@ -63,7 +78,7 @@ The management company almost always has the spreadsheet. One email gets it, and
 If a PDF really is all you have:
 
 1. **Open it and try to select the rows.** If the text highlights, copy it and paste it into the box. That works fine.
-2. **If nothing highlights**, it is a scan — photographs of paper, with no text in it for anything to read. Type the suites in by hand, or go back and ask for the spreadsheet.
+2. **If nothing highlights**, it is a scan: photographs of paper, with no text in it for anything to read. Type the suites in by hand, or go back and ask for the spreadsheet.
 
 Either way CRE Fuel tells you what it could not read, rather than pretending the roll was empty.
 
@@ -71,7 +86,7 @@ Either way CRE Fuel tells you what it could not read, rather than pretending the
 
 | Field | What to put in it |
 | --- | --- |
-| **Unit(s)** | The suite number. If one lease covers several suites, list them comma-separated — `100, 110`. |
+| **Unit(s)** | The suite number. If one lease covers several suites, list them comma-separated: `100, 110`. |
 | **Tenant** | The name on the lease. Leave it **blank if the space is vacant**. |
 | **Area (SF)** | Square footage of the space. |
 | **Rent** and **Rent basis** | The rent, and which unit you typed it in. |
@@ -89,8 +104,8 @@ If a tenant holds two or three suites on a single lease, **enter it as one space
 
 You do not have to convert anything. Pick the basis that matches your paperwork:
 
-- **$ / month** — a monthly dollar amount
-- **$ / year** — an annual dollar amount
+- **$ / month**: a monthly dollar amount
+- **$ / year**: an annual dollar amount
 - **$ / SF / month**
 - **$ / SF / year**
 
@@ -99,6 +114,10 @@ CRE Fuel stores what you typed and works out the rest. The rent roll always show
 <Warning>
   If you enter a rent, you must pick a basis. CRE Fuel will not guess. Assuming a yearly figure was monthly would show a rent twelve times too large, and you would have no way of knowing.
 </Warning>
+
+## Get reminded before a lease ends
+
+Open a space with the pencil and set **Lease to**. Then click **Remind me before this lease expires** and choose how many days ahead you want to hear about it. CRE Fuel shows you the date you will be told to call. Click **Turn off** to stop the reminder.
 
 ## What the closed card tells you
 
@@ -112,7 +131,7 @@ If any lease has run past its end date, the card says so in orange. That is the 
 
 Sometimes the card shows this instead of a percentage. It means CRE Fuel cannot work occupancy out honestly, and it will not print a number it cannot stand behind.
 
-This happens when a space is marked as unknown, or when **any** space has no square footage to measure against — a pad site, a parking area, a cell tower on a ground lease.
+This happens when a space is marked as unknown, or when **any** space has no square footage to measure against: a pad site, a parking area, a cell tower on a ground lease.
 
 One unmeasurable space is enough to withhold the figure, and that is deliberate. If your only vacancy is a pad with no square footage, the arithmetic would say the building is 100% leased while a space stands empty.
 
@@ -124,7 +143,7 @@ One unmeasurable space is enough to withhold the figure, and that is deliberate.
 
 It is tempting to only enter the leases. Do not.
 
-**A vacant suite is a row too** — the unit number and its size, with the tenant left blank. Without it, the occupancy figure is wrong and the empty space never reaches your Available Spaces list, which is where it turns into work.
+**A vacant suite is a row too**: the unit number and its size, with the tenant left blank. Without it, the occupancy figure is wrong and the empty space never reaches your Available Spaces list, which is where it turns into work.
 
 ## Free rent is not the same as vacant
 
@@ -134,7 +153,7 @@ Leaving the tenant name blank would mark the suite empty and put it on your avai
 
 ## Keeping it current
 
-Open the card, click the pencil on any row, change what moved, and save. Rent steps, a renewal, a tenant moving out — all of it is a row edit.
+Open the card, click the pencil on any row, change what moved, and save. Rent steps, a renewal, a tenant moving out: all of it is a row edit.
 
 When a tenant vacates, clear the tenant name and the lease dates. The suite moves to vacant and appears on **Available spaces** straight away.
 

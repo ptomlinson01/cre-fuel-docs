@@ -8,11 +8,12 @@ Duplicate contacts clutter your list, skew your call counts, and cause confusion
 
 CRE Fuel groups likely duplicates by one signal at a time, and you choose which:
 
-| Match by | What it catches |
+| Match | What it catches |
 |---|---|
-| **Email** (default) | The strongest signal. The same address entered twice is almost always the same person. |
-| **Name** | The same person typed in twice with no email, or two different ones. |
-| **Company** | Everyone recorded under one business, useful for spotting the same contact entered under slightly different names. |
+| **by name** | The same person typed in twice. This is what you get when you first turn the filter on. |
+| **by email** | The strongest signal. The same address entered twice is almost always the same person. |
+| **by company** | One company spelled more than one way across your contacts. |
+| **by similar name** | A name spelled two ways, such as Freebury and Freeberry, that an exact match would miss. |
 
 <Warning>
   **Duplicates are never matched on phone number, on purpose.** In CRE, a whole brokerage often shares one main office line. Matching on phone would flag seventy unrelated agents as the same person and bury the real duplicates underneath.
@@ -28,25 +29,38 @@ CRE Fuel groups likely duplicates by one signal at a time, and you choose which:
 
 ## Merge Duplicate Contacts
 
+Do this on a computer. The duplicate scan is not on the phone.
+
 <Steps>
-  <Step title="Go to Contacts">
-    Click **Contacts** in the left sidebar.
+  <Step title="Go to Contacts and click Filter">
+    Click **Contacts** in the left sidebar, then the **Filter** button beside the search box.
   </Step>
-  <Step title="Open Duplicates">
-    Click **Duplicates** near the top of the Contacts page. CRE Fuel shows a list of suggested duplicate pairs.
+  <Step title="Tick Duplicates">
+    **Duplicates** is the last group in the filter panel. Tick it, then choose how to match: **by name**, **by email**, **by company**, or **by similar name**.
   </Step>
-  <Step title="Review the match">
-    Click on a pair to see both records side by side. Check the names, notes, and tags to confirm they are the same person.
+  <Step title="Wait for the scan">
+    CRE Fuel scans your whole book, which can take 10 to 15 seconds on a large one. The list is then replaced by the likely duplicates, with matching records next to each other and the Email and Phone columns showing so you can compare.
   </Step>
-  <Step title="Merge or Dismiss">
-    Click **Merge** to combine the two records into one. Click **Dismiss** if the records are actually different people and should stay separate.
+  <Step title="Tick the records that are the same person">
+    Tick two or more rows. A bar appears at the bottom right. Click **Merge**.
+  </Step>
+  <Step title="Pick the record to keep">
+    The **Smart merge** window shows the records side by side, with what is unique to each one. Pick the one to keep, then click the **Merge** button at the bottom.
   </Step>
 </Steps>
 
+If two rows are really different people, do nothing. Leave them unticked and they stay as they are.
+
 <Warning>
-  Merging is not reversible. Once you click Merge, the two records become one and the duplicate is permanently deleted. Review both records carefully before you confirm.
+  Merging is not reversible. The record you keep stays and the others are deleted. Review them carefully before you confirm.
 </Warning>
 
 ## What Happens When You Merge
 
-When you merge two contacts, CRE Fuel keeps the most complete information from both records. Notes, tags, and activity history are combined into the surviving record.
+Everything from the other records folds into the one you keep: tags, custom fields, notes, tasks, referral and property links, and any extra emails and phone numbers. A note is added to the kept record listing every change.
+
+<Warning>
+  **Conversation history cannot move between contacts.** Texts and emails stay with the record they were sent on, and are lost when that record is deleted. So keep the record with the most history. The merge window shows the counts for each one to help you choose.
+</Warning>
+
+Merge can also be used any time, without the Duplicates filter: tick two or more contacts on any list and click **Merge**.

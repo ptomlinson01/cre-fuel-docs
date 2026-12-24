@@ -1,7 +1,7 @@
 ---
 title: "Preparing a Spreadsheet for Import"
 sidebarTitle: "Spreadsheet Import"
-description: "How to shape your spreadsheet before importing: which columns are required, how re-importing behaves, and how to bring across fields CRE Fuel does not have yet."
+description: "How to shape your spreadsheet before importing: which columns are required, how re-importing behaves, who the contacts are assigned to on a team, and how a call sheet of properties and possible owners comes in."
 ---
 
 For the five-step version, see [Import Contacts](/getting-started/import-contacts). This page is the detail: what your file needs to contain and what happens to it.
@@ -12,40 +12,88 @@ For the five-step version, see [Import Contacts](/getting-started/import-contact
   In Google Sheets: **File > Download > Comma Separated Values (.csv)**.
   In Excel: **File > Save As**, then choose **CSV**.
 
-  If you upload an Excel file directly, nothing will happen, and the reason will not be obvious.
+  The file picker only offers CSV files, so an Excel file will not show up to choose.
 </Warning>
 
-## Required Columns
+## What Your File Needs
 
-Your file must include at least these two things:
+At least one column that says who each person is: a **name**, an **email**, or a **phone number**. A row with none of the three is skipped.
 
-- **Name** (first and last name, or a combined full name column)
-- **Phone** or **Email** (at least one of the two)
+Everything else (company, title, address, tags, notes, source) is optional but worth bringing. Include an email or phone wherever you have one, because that is how CRE Fuel recognises people you already have.
 
-All other columns like Company, Property Type, Tags, and Notes are optional but recommended.
+<Note>
+  One file can bring in up to 5,000 contacts. A longer file imports its first 5,000 rows and tells you so. For the rest, split the file or use the white-glove option on the same page.
+</Note>
 
 ## Import Your Contacts
 
 <Steps>
-  <Step title="Go to Contacts">
-    Click **Contacts** in the left sidebar.
-  </Step>
-  <Step title="Open Import">
-    Click **Import** near the top of the Contacts page.
+  <Step title="Open the import page">
+    Go to **Settings → Account → Import & Export Contacts**.
   </Step>
   <Step title="Upload your file">
-    Click **Choose File** and select your CSV file. CRE Fuel reads the file and shows you a column mapping screen.
+    Drag your CSV onto the box, or click **Choose a file**.
   </Step>
-  <Step title="Map your columns">
-    For each column in your spreadsheet, use the dropdown to select the matching CRE Fuel field. For example, map your "Full Name" column to the **Name** field. Skip any columns you don't need.
+  <Step title="Check the matches">
+    CRE Fuel reads your column headings and matches each one to a CRE Fuel field for you. Each row shows your heading, a sample value from the file, and the field it will go into. Fix any that look wrong. A column set to **Do not import** is ignored.
   </Step>
-  <Step title="Preview the import">
-    CRE Fuel shows a preview of the first few rows. Confirm the data looks correct before continuing.
+  <Step title="Keep a column CRE Fuel has no field for">
+    Open that column's dropdown and choose **＋ Create a new field…** at the bottom. Name it and click **Create & use**.
+  </Step>
+  <Step title="Say whose contacts these are (teams only)">
+    If you have teammates, **Whose contacts are these?** appears above the import button. See the section below.
   </Step>
   <Step title="Click Import">
-    Click the **Import** button. CRE Fuel loads your contacts and shows a summary when finished.
+    The button shows the count, for example **Import 1,240 contacts**. Leave the tab open while it runs. When it finishes you see how many were imported, how many were already in your contacts and left untouched, and any rows that failed, with the reason for each.
   </Step>
 </Steps>
+
+<Tip>
+  Exports from other systems work as they come. Headings written with underscores, such as `company_name` or `work_emails`, are matched the same as headings with spaces, so a Buildout export keeps its company and address.
+</Tip>
+
+<Note>
+  A second phone number is filed as **Home**, **Work**, **Mobile**, or **Landline**. A "Main" or "Office" number is filed as Work. Any other label is dropped, and the number itself still comes in.
+</Note>
+
+## Whose Contacts Are These?
+
+On a team, every imported contact can carry the name of the person who brought it in, so each person can filter to their own.
+
+| Who is importing | What happens |
+|---|---|
+| The account owner or an admin | You get a **Whose contacts are these?** dropdown. It starts on **Me**. Pick a teammate to load their file for them, or **Nobody (shared)** to leave the contacts unassigned. |
+| A teammate who only sees their own contacts | No choice to make. The page says the contacts will be assigned to you, so you can find and work them. They belong to the team's account. |
+| A solo broker | Nothing to pick. The question does not appear. |
+
+Contacts that were already in CRE Fuel are skipped, so an import never changes who an existing contact is assigned to.
+
+## Importing a Call Sheet
+
+Some files are not a list of people. They are a list of **properties**, one per row, each with several people who might own it.
+
+CRE Fuel recognises this shape when you upload it and shows **This looks like a call sheet** instead of the column matching. Each property comes in as a property, and each person on the row comes in as their own contact with their own phone numbers, attached to that property.
+
+You answer a few questions first:
+
+| Question | Your choices |
+|---|---|
+| **How many people per property?** | The first 1, 2, 3, or 5, or everyone on the row. People with a phone number are kept ahead of people without one. |
+| **People with no phone number** | Leave them out, or bring them in with email only. |
+| **Phone numbers with no name beside them** | Leave them out, or bring them in as "Unknown owner". |
+| **Emails per person** | The first one only, the first 2, or all of them. |
+| **Additional properties owned** | Make a property for each one, or leave them out. |
+| **Name this list** | A name for the batch, so you can pull the list back up. |
+
+Before anything is saved, the page tells you exactly how many properties, people, phone numbers, and emails it will bring in, and lists anything it is leaving out and why.
+
+<Note>
+  **Each person is attached as a point of contact, not as the owner.** A call sheet names people who *might* own the building. When a call confirms who does, change that person to Owner on the property.
+</Note>
+
+Everyone brought in is tagged `cold-call` and `possible-owner`, plus a tag for the list name you typed. People already in your contacts are not added again and nothing on them is changed. They are only attached to the property. A property already on file keeps the details it has.
+
+If CRE Fuel got it wrong and your file really is a plain list of people, click **Not a call sheet? Treat it as a plain list of contacts and match the columns myself**.
 
 <Accordion title="What happens to contacts that already exist?">
   Before creating anything, CRE Fuel checks each row against your existing contacts by **email or phone number**. If it finds a match, that row is **skipped entirely**. Nothing is written and your existing contact is left exactly as it was.
@@ -58,5 +106,5 @@ All other columns like Company, Property Type, Tags, and Notes are optional but 
 </Accordion>
 
 <Tip>
-  Nothing is flagged for review during an import. To find accidental doubles afterwards, use **Contacts > Duplicates**, which sweeps your whole list as a separate job. See [Duplicates](/contacts/duplicates).
+  Nothing is flagged for review during an import. To find accidental doubles afterwards, open **Contacts**, click **Filter**, and tick **Duplicates**, which sweeps your whole list as a separate job. See [Duplicates](/contacts/duplicates).
 </Tip>

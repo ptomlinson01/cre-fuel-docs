@@ -8,33 +8,40 @@ Tags let you group contacts any way that makes sense for your business. You crea
 
 ## What Tags Are
 
-A tag is a short label you attach to one or more contacts. Tags are free-form, so you can use anything that fits your workflow. Common examples:
+A tag is a short label you attach to one or more contacts. One contact can have as many tags as you need. Examples:
 
-- Seller
-- Buyer
-- Hot Lead
-- Office
-- Industrial
-- Follow Up This Week
+- `seller-hot`
+- `buyer-cash`
+- `past-client`
+- `cre-owner`
 
-One contact can have as many tags as you need.
+<Note>
+  **Tags are lowercase, with dashes instead of spaces.** Type "Past Client" and CRE Fuel saves `past-client`, so you never end up with two spellings of the same tag.
+</Note>
+
+<Note>
+  **Buyers are tagged `buyer-cash` or `buyer-finance`.** The older `vip-buyer` and `90-day-buyer` tags are retired. If you type one, CRE Fuel saves the current tag in its place.
+</Note>
+
+What someone buys (office, retail, industrial, land) is not a tag. It is the **Asset Type** field. See [Contacts Overview](/contacts/overview).
 
 ## Add a Tag to a Contact
 
 <Steps>
-  <Step title="Open the contact record">
+  <Step title="Open the contact">
     Click **Contacts** in the left sidebar, then click the contact's name.
   </Step>
-  <Step title="Find the Tags field">
-    Scroll to the **Tags** field in the contact record.
+  <Step title="Click Add in the Tags row">
+    The **Tags** row sits near the top of the contact. Click **Add**.
   </Step>
-  <Step title="Add your tag">
-    Click inside the Tags field and type a new tag name, or click an existing tag from the dropdown to apply it.
-  </Step>
-  <Step title="Save">
-    Click **Save**. The tag is now attached to that contact.
+  <Step title="Type or pick the tag">
+    Start typing and pick an existing tag from the list, or type a new one and press <kbd>Enter</kbd>. It saves straight away. There is no Save button.
   </Step>
 </Steps>
+
+To take a tag off, click the X on it.
+
+To tag many people at once, select them on the Contacts list and use **Edit**, then **Add tag**. See [Bulk Actions and Export](/contacts/bulk-actions-and-export).
 
 ## Filter Contacts by Tag
 
@@ -43,16 +50,32 @@ One contact can have as many tags as you need.
     Click **Contacts** in the left sidebar.
   </Step>
   <Step title="Open filters">
-    Click the **Filter** button next to the search bar.
+    Click the **Filter** button beside the search box.
   </Step>
-  <Step title="Select a tag">
-    Under the Tags section, click the tag you want to filter by. CRE Fuel immediately shows only contacts with that tag.
+  <Step title="Tick Tags and pick a tag">
+    Under **General**, tick **Tags** and pick the tag. The list narrows to contacts carrying it.
   </Step>
-  <Step title="Combine tags">
-    Click additional tags to narrow the list further. CRE Fuel returns contacts that match all selected tags.
+  <Step title="Add more tags">
+    Click **+ Add another tag**. With several tags picked you choose how they combine: **has any of** shows everyone on at least one of them, and **has all of** shows only people carrying every one. **has any of** is what you get unless you change it.
+  </Step>
+  <Step title="Leave people out by tag">
+    Tick **Not tagged**, just under Tags, and pick the tags to leave out. Anyone carrying any of them drops off the list.
   </Step>
 </Steps>
+
+There is more on both filters, and on **Tags has no value**, in [Filters](/contacts/filters).
+
+## Lists
+
+The **Lists** button beside **Filter** recalls a list in one click.
+
+- **Standard** lists come with CRE Fuel: Sellers, Hot Sellers, Cash buyers, Financed buyers, Past Clients, and more. Click the gear beside **Standard** to choose which ones show.
+- **My lists** are the ones you save. Set your filters, open **Lists**, click **Save current filter as a list…**, and name it. They are yours alone and follow you to any computer you sign in on.
 
 <Note>
   Tags are also how you build the lists a blast goes to. Any tag you create here is available when you filter and save a list on this screen.
 </Note>
+
+## Manage Your Tags
+
+**Settings → Customization → Tags** shows every tag and how many contacts carry it.

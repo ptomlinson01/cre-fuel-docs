@@ -1,0 +1,127 @@
+---
+title: "What Is on a Property Page"
+sidebarTitle: "Property Page"
+description: "A tour of the property page: the picture, the facts, Property Notes, Address notes, documents, and how to link an owner to the right condo unit."
+---
+
+Every building, suite or parcel you track has its own page. Go to **Properties > All properties** and click a row to open one. To make a new one, click **Add property**.
+
+## The top of the page
+
+- **A picture of the building.** If you have added a photo to the property's **Documents**, the newest photo is used, and clicking it opens it full size. If there is no photo, CRE Fuel shows a Street View picture of the address where one is available. If there is neither, you see a plain building icon.
+- **The address.** Click it to edit it. The small copy icon beside it copies the address.
+- **Talking Points.** Opens the property's talking points in a small window for your second monitor. See [Talking Points](/properties/talking-points).
+- **Delete.** For clearing a duplicate. If people are linked to the property the button reads **Can't delete** with the number linked. Click it to see why and what to do.
+
+<Tip>
+  If two records are the same building, do not delete one. On the Properties list, tick both rows and click **Merge**. That keeps the contacts and folds the two records into one.
+</Tip>
+
+## The buttons under the address
+
+| Button | What it does |
+| --- | --- |
+| **Enrich data** | Looks the address up in public records and fills in facts that are blank. |
+| **Address notes** | Searches the web for what is at the address and writes bullet points into Property Notes. |
+| **Back of napkin** | A quick, rough value estimate for the building. |
+| **Cap rate calc** | A cap rate calculator, filled in with this property's size, price and cap rate where you have them. |
+| **History** | The building's closed deals and the leads from each past listing. |
+
+### Enrich data
+
+Click **Enrich data** and CRE Fuel looks the address up in your county's public records, then fills in what it finds. It leaves alone anything you already filled in. A line under the buttons tells you how many fields it filled.
+
+If no owner is linked to the property and the record names one, CRE Fuel adds that owner as a contact and links them. It never replaces an owner you already linked.
+
+There is nothing to connect. The county is picked from the property's address. Where a county is not covered yet, Enrich data falls back to a public web search. To see what your county provides, go to **Settings > Integrations > Property Records**.
+
+### Address notes
+
+**Address notes** answers the questions the public record does not: who is in the building, what they do, their website, and past listings.
+
+<Steps>
+  <Step title="Click Address notes">
+    You will see **Searching the web for this address. This takes about a minute.**
+  </Step>
+  <Step title="Read the result in Property Notes">
+    Up to 8 bullet points are added to the **Property Notes** box, under whatever you had already typed. Each bullet carries a link to where it came from when there is one. The block is headed **About this address** with the date of the search.
+  </Step>
+  <Step title="Run it again any time">
+    A second run replaces the earlier bullets with fresh ones. Your own notes above them are never touched.
+  </Step>
+</Steps>
+
+<Note>
+  **It only runs when you click.** CRE Fuel never searches an address on its own. Each search counts toward your account's monthly AI allowance. If the allowance is used up, a line under the buttons tells you so and nothing is written.
+</Note>
+
+Other things it may tell you:
+
+- **The web search found nothing solid about this address.** Nothing was written.
+- **Found details, but Property Notes is full. Trim the notes and run it again.**
+
+## The facts
+
+The top card holds what you read first: the owner, the **Status**, **For sale / lease**, the price boxes, and the main facts. Click any fact to change it.
+
+- **Status** and **For sale / lease** are covered in [Listings and Off-Market](/properties/listings-and-off-market).
+- **Property Notes** is your own free text about the building. It is private to you and your team.
+- **More details** at the bottom right of the card opens the rest of the facts, grouped as Physical, Financial, Lease, Ownership and so on. It only lists facts that are filled in. Click **Add details** to see the empty ones.
+- **Customize fields** lets you choose which facts show on the card.
+
+A few facts worth knowing about:
+
+| Fact | Where it shows | What it holds |
+| --- | --- | --- |
+| **Lot Size (SF)** | More details, under Physical | The lot in square feet. The lot in acres is a separate fact in the main grid. One does not fill in the other. |
+| **Property Subtype** | More details, under Physical | The kind of building in plain words, for example a shopping center or a warehouse. |
+| **Co-Owner** | The main facts, once it is filled in | A second owner's name. If you dial with Mojo, it can arrive from Mojo's Misc Fields. See [Mojo Dialer](/calling-texting/mojo-dialer). |
+
+## Documents
+
+The **Documents** card holds the files for this building. Click the card to open it, then click the upload box or drop files onto it. PDFs, images and Office files are accepted.
+
+For each file you can **Open** it, copy a link to it, **Send** it to a contact by email, or set it as the listing's **Flyer / OM** link.
+
+### One set of files for the property and its deals
+
+A deal's files and a property's files are shown together, so you do not have to remember where you filed something.
+
+- On the property page, files that were added on one of this building's deals show under **On the deal**, each with the name of the deal it belongs to. They are read-only here. Add or remove them on the deal card.
+- On a deal card, the property's files are listed too.
+
+If the same file name is on both, it is treated as one file.
+
+**Document links** sits below the files. Use **Add a document link** for something that lives on another site. Anyone you share that link with needs access on that site.
+
+## Rent roll and people
+
+- **Rent Roll** lists the spaces in the building. See [Rent Roll](/properties/rent-roll).
+- **Deal Room** shows everyone tied to the building by their part in it: who sold, who bought, who leased, and who inquired. Under **Inquired**, **Call all** starts a call list of the people who asked about this property.
+
+## Linking an owner to a condo unit
+
+In a condo building, each unit has its own owner. If you link a contact as the owner of the building's street address with no unit, you are saying they own every unit.
+
+So CRE Fuel checks. When you add a property under **Owned** on a contact, and the address names no unit, and you already have unit records at that building, it stops and asks **Which unit?**
+
+You have three ways to answer:
+
+1. **Type the unit** in the **Unit / Suite #** box and save.
+2. **Pick a unit already on file** from the list below the box.
+3. Click **They own the whole building** if they really do.
+
+<Tip>
+  Not sure which unit they own? The county record for the parcel (the APN) shows the unit.
+</Tip>
+
+The same question is asked when you create a new contact and type an owned address. **Create** waits until you have answered it.
+
+This only applies to **Owned**. Properties added under Leasing or Inquired are not asked.
+
+### Spotting a wrong link
+
+On a contact's **Properties** section, each Owned row at a building with units on file tells you what it is linked to:
+
+- **Suite 110 · 13 units on file** means the contact is linked to one unit.
+- **Whole building · 13 units on file** is a warning. The contact is linked to the whole building in a place where you have unit records. Check that is right.

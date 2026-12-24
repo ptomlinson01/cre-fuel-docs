@@ -1,12 +1,12 @@
 ---
 title: "Connect Mojo Dialer So Flagged Contacts Land in CRE Fuel"
 sidebarTitle: "Mojo Dialer"
-description: "Dial in Mojo, flag someone, and they appear in CRE Fuel tagged and ready — automatically. You set this up once, and only the account owner sets it up."
+description: "Dial in Mojo, flag someone, and they appear in CRE Fuel tagged and ready, automatically. You set this up once, and only the account owner sets it up."
 ---
 
 If you dial with Mojo, this connects the two. You flag someone in Mojo, and a few seconds later they are in CRE Fuel, tagged, with their phone numbers, their notes, and the property address attached as a real property record.
 
-You set it up once. After that you never come back to this screen — you just dial.
+You set it up once. After that you never come back to this screen. You just dial.
 
 <Note>
   **Not a Mojo user? Skip this page entirely.** Nothing here applies to you, and nothing in CRE Fuel is waiting on it.
@@ -14,14 +14,14 @@ You set it up once. After that you never come back to this screen — you just d
 
 ## Who sets this up
 
-**Only the account owner.** The Mojo setup is one shared configuration for your whole brokerage — every person on your team syncs through it — so one person owns it and everyone else inherits it.
+**Only the account owner.** The Mojo setup is one shared configuration for your whole brokerage. Every person on your team syncs through it, so one person owns it and everyone else inherits it.
 
 If you are on someone's team, you will see the screen and what each group does, but the settings are read-only for you. That is deliberate: a change here re-tags what the entire team is dialing, and there is no per-person copy to fall back on.
 
 ## Before you start
 
 - **Use Chrome, Edge, or Brave.** The connector is a browser add-on, and Safari and Firefox cannot install it.
-- **Be logged into Mojo** in that same browser. CRE Fuel never asks for your Mojo password — it uses the session you are already signed into.
+- **Be logged into Mojo** in that same browser. CRE Fuel never asks for your Mojo password. It uses the session you are already signed into.
 
 ## Set it up
 
@@ -63,13 +63,21 @@ A useful way to think about it: a group answers "what did I just learn about thi
 
 When someone syncs, CRE Fuel carries:
 
-- **Every phone number** on the person in Mojo, not just the first one
+- **Every phone number** on the person in Mojo, not just the first one. Numbers filed under different phone types in Mojo all come across, and the same number is never added twice.
 - **Their notes**, kept with their original dates
 - **The property address**, attached as a linked property record
 
 <Note>
   **The address becomes a property, not the contact's home address.** The address column in Mojo is the building you are calling about, not where the person lives. CRE Fuel files it as a property and links them to it, which is why you can later search by building and find every owner you have ever spoken to about it.
 </Note>
+
+## Optional extra: Mojo's Misc Fields
+
+If you type property details into Mojo's Misc Fields, such as property type, square footage, sale price or a co-owner's name, CRE Fuel can put each one on the property instead of dropping it.
+
+On **Settings > Integrations > Mojo Dialer**, click **Optional extra: Mojo's Misc Fields** and say which Misc Field goes where. This is not what turns syncing on. That is the group setup above.
+
+A co-owner's name that comes across this way shows as **Co-Owner** in the main facts on the [property page](/properties/property-page).
 
 ## Keeping it running
 
@@ -80,15 +88,15 @@ The connector works while your browser is open and you are logged into Mojo. Two
 
 ## If contacts stop arriving
 
-CRE Fuel tells you when the pipe is broken rather than leaving you to guess. If you see a banner at the top of the screen, read it before doing anything else — it says which of these it is.
+CRE Fuel tells you when the pipe is broken rather than leaving you to guess. If you see a banner at the top of the screen, read it before doing anything else. It says which of these it is.
 
 <AccordionGroup>
   <Accordion title="None of your Mojo groups are connected yet">
-    Nothing has been mapped, so everything you flag goes nowhere. If you are the account owner, go to **Settings > Integrations > Mojo Dialer** and map your groups. If you are on someone's team, ask them — you cannot change it yourself, by design.
+    Nothing has been mapped, so everything you flag goes nowhere. If you are the account owner, go to **Settings > Integrations > Mojo Dialer** and map your groups. If you are on someone's team, ask them. You cannot change it yourself, by design.
   </Accordion>
 
   <Accordion title="Mojo sync is down">
-    Something on our side could not be read. Keep dialing — your flags are held and go through once it clears.
+    Something on our side could not be read. Keep dialing. Your flags are held and go through once it clears.
   </Accordion>
 
   <Accordion title="No Mojo tags have reached CRE Fuel in a while">
@@ -100,22 +108,22 @@ CRE Fuel tells you when the pipe is broken rather than leaving you to guess. If 
   <Accordion title="One specific person did not come across">
     Open **Settings > Integrations > Mojo Dialer** and hit **Catch up** on their group. That re-checks the group for anyone missing.
 
-    Catch up is available to everyone on the team, not just the owner — it uses the existing setup rather than changing it.
+    Catch up is available to everyone on the team, not just the owner. It uses the existing setup rather than changing it.
   </Accordion>
 
   <Accordion title="I flagged someone and then deleted their phone number in Mojo">
-    Flag first, then wait a few seconds before deleting the number. CRE Fuel reads the person's details from Mojo at the moment it carries them over, so a number removed too quickly can leave the record incomplete.
+    Flag first, then wait a few seconds before deleting the number. CRE Fuel reads the person's details from Mojo at the moment it carries them over, so a number removed too quickly can leave the record incomplete. If the number is also written in that person's notes in Mojo, CRE Fuel picks it up from there.
   </Accordion>
 </AccordionGroup>
 
 ## Groups you do not want synced
 
-Mojo will not let you deselect every group — one always has to stay checked. Most brokers keep a spare group called **NO-GROUP** to park an accidental flag on.
+Mojo will not let you deselect every group. One always has to stay checked. Most brokers keep a spare group called **NO-GROUP** to park an accidental flag on.
 
 CRE Fuel knows about that one and will never sync it, whatever you map it to. You do not need to do anything to make that true.
 
 <Accordion title="Do I have to map every group?">
-  No. Map the ones that mean something and leave the rest alone. An unmapped group is simply ignored — flagging someone into it does nothing, which is often exactly what you want.
+  No. Map the ones that mean something and leave the rest alone. An unmapped group is simply ignored. Flagging someone into it does nothing, which is often exactly what you want.
 </Accordion>
 
 <Accordion title="Does the add-on see anything besides Mojo?">

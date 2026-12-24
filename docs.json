@@ -46,17 +46,25 @@
               "contacts/overview",
               "contacts/add-and-search",
               "contacts/tags-and-lists",
+              "contacts/filters",
+              "contacts/bulk-actions-and-export",
               "contacts/duplicates",
-              "contacts/import-from-spreadsheet"
+              "contacts/import-from-spreadsheet",
+              "contacts/notifications"
             ]
           },
           {
             "group": "Calling and Texting",
             "pages": [
               "calling-texting/making-calls",
+              "calling-texting/calls-and-tasks",
               "calling-texting/call-recordings-and-notes",
+              "calling-texting/voicemail-drop",
               "calling-texting/cadences",
+              "calling-texting/reminders",
               "calling-texting/guided-call-sessions",
+              "calling-texting/texting",
+              "calling-texting/texting-setup",
               "calling-texting/mojo-dialer"
             ]
           },
@@ -67,6 +75,7 @@
               "deals/sellers-and-buyers",
               "deals/tenants",
               "deals/moving-through-stages",
+              "deals/deal-card",
               "deals/closing-and-commissions"
             ]
           },
@@ -81,6 +90,9 @@
           {
             "group": "Properties",
             "pages": [
+              "properties/property-page",
+              "properties/listings-and-off-market",
+              "properties/talking-points",
               "properties/rent-roll",
               "properties/available-spaces"
             ]
@@ -90,7 +102,9 @@
             "pages": [
               "marketing/email-and-text-blasts",
               "marketing/audiences",
-              "marketing/nurture-campaigns"
+              "marketing/nurture-campaigns",
+              "marketing/sending-email",
+              "marketing/email-templates"
             ]
           },
           {
@@ -116,6 +130,8 @@
               "settings/account-settings",
               "settings/team",
               "settings/pipelines",
+              "settings/refer-a-broker",
+              "settings/connect-your-ai",
               "troubleshooting/faq"
             ]
           }

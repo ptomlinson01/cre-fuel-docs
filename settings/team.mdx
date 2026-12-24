@@ -1,71 +1,179 @@
 ---
-title: "Invite Team Members and Manage Their Roles in CRE Fuel"
+title: "Add Teammates and Set What Each One Can See"
 sidebarTitle: "Team"
-description: "Invite colleagues to your CRE Fuel account, assign the right role to each person, and easily remove members whenever your team changes."
+description: "Add people to your CRE Fuel account, pick a role, fine-tune their permissions, share single records, and remove someone when your team changes."
 ---
 
-If you work with partners, assistants, or a small brokerage team, you can bring them into CRE Fuel and control exactly what each person can see. Roles keep sensitive deal data private until you are ready to share it.
+If you work with partners, junior agents, or an assistant, you can bring them into your account and decide exactly what each person can see and do. All of it is on one page: **Settings → Team → Teammates**.
 
-## Invite a Team Member
+<Note>
+  Only the account owner and Admins can open **Settings → Team**. Everyone else does not see it.
+</Note>
+
+## Add a teammate
 
 <Steps>
-  <Step title="Open Team settings">
-    Go to **Settings > Team**.
+  <Step title="Open Teammates">
+    Go to **Settings → Team → Teammates**. You can also click your initials at the top right and choose **My Team**.
   </Step>
-  <Step title="Start the invitation">
-    Click **Invite Member**.
+  <Step title="Click Add teammate">
+    In the **Your team** card, click **Add teammate**.
   </Step>
-  <Step title="Enter their email">
-    Type the colleague's email address into the field.
+  <Step title="Enter their name and email">
+    Fill in **First name**, **Last name**, and **Work email**.
   </Step>
-  <Step title="Choose a role">
-    Select **Admin** or **Member** from the Role dropdown. See the role descriptions below before you choose.
+  <Step title="Pick a role">
+    Choose **Admin**, **Junior Agent**, or **Assistant (TC)**. The roles are explained below.
   </Step>
   <Step title="Send the invite">
-    Click **Send Invite**. Your colleague will receive an email with a link to set up their account.
+    Click **Send invite**. They get an email with a link to set their own password, then they sign in at CRE Fuel.
   </Step>
 </Steps>
 
+<Tip>
+  If the page says the person was added but the set-password email did not go out, tell them to open the sign-in screen and click **Set my password**. They enter their email and get a fresh link.
+</Tip>
+
 <Note>
-  Each teammate connects **their own cell** the same way you did, under **Settings > Phone > Your Phone**. There is no number to assign them and nothing for you to set up on their behalf. Their calls go out showing their number, and callbacks ring their phone.
+  Each teammate connects **their own cell** the same way you did, under **Settings → Phone → Your Phone**. There is nothing for you to set up on their behalf. Only they can do it, because the code is sent to their handset.
 </Note>
 
 ---
 
-## Role Permissions
+## The three roles
 
-<CardGroup cols={2}>
+A role is a starting point. You can adjust any person afterward with the **Permissions** boxes described in the next section.
+
+<CardGroup cols={3}>
   <Card title="Admin" icon="shield-check">
-    Can view and edit **all deals and contacts** on the account, including records owned by other members. Use this role for trusted partners or a lead admin.
+    Your right hand. Full access: Settings, the whole book, and money.
   </Card>
-  <Card title="Member" icon="user">
-    Can view and edit **only their own deals and contacts**. Records owned by other members are not visible. Use this role for agents or assistants who should work in their own lane.
+  <Card title="Junior Agent" icon="user">
+    Works only the contacts and deals assigned to them, plus your agents, vendors, and buyer book. Sees the value on their own deals, but not your commissions, checks, or overall numbers. Cannot export or delete unless you allow it. No Settings.
+  </Card>
+  <Card title="Assistant (TC)" icon="clipboard-list">
+    Runs tasks, docs, and timelines across the team. Money screens hidden.
   </Card>
 </CardGroup>
 
-<Tip>
-  Start new hires as Members. Promote them to Admin only once you are comfortable sharing the full pipeline with them. This keeps your sensitive deal data private in the meantime.
-</Tip>
+To change someone's role later, use the role dropdown on their row. The row for the account owner shows **Owner** and has no dropdown.
+
+<Note>
+  The **Junior Agent** role used to be called **Agent**. It is the same role with a clearer name. Nobody's access changed when it was renamed.
+</Note>
 
 ---
 
-## Remove a Team Member
+## Fine-tune one person's permissions
+
+Under each teammate's name, click **Permissions** to open their boxes.
+
+**One rule covers every box: a ticked box means they can, an unticked box means they cannot.** Each change saves as you make it. There is no Save button. A box you have changed from the role's default is marked **custom**, and **Back to the [role] defaults** undoes all of them.
+
+### What they can see
+
+| Box | What it gives them |
+|---|---|
+| **The whole database** | Every contact and deal on the account. Unticked, they see only what is assigned to them, plus whichever of the three groups below you tick. |
+| **Agents and brokers** | Every CRE broker and residential agent in the database. Without it they cannot email a broker who calls about your listing. |
+| **Vendors** | Title companies, lenders, contractors, attorneys, property managers. |
+| **Buyer book** | Every investor tagged as a cash or financed buyer, and the deals on your Buyers pipeline. |
+
+The three groups only matter for someone who does not have the whole database. When **The whole database** is ticked, they show as ticked and greyed, because they are already included.
+
+### Money
+
+| Setting | What it gives them |
+|---|---|
+| **Commissions & checks** | A dropdown with three choices. **Nothing**: no commission screens at all. **Only deals they sourced**: they watch a deal they brought in and see its real numbers, and none of your other deals. **Everything**: the whole ledger, checks, and receivables. |
+| **Production numbers** | Deal volume, scorecards, and sourcing attribution. Your overall numbers, not any one deal. |
+
+### What they can do
+
+| Box | What it gives them |
+|---|---|
+| **Put their name on contacts they add** | Contacts they add or import are assigned to them, so they can filter to what they brought in. Untick it for someone who loads leads for the team. |
+| **Export to a file** | Download contacts, deals, or properties as a file. Leave it unticked for anyone who should work your book but not leave with a copy of it. |
+| **Delete records** | Remove contacts, deals, and properties, including in bulk. Merging duplicates needs this too. |
+| **Call through the app** | Make and log calls from inside CRE Fuel. Untick it for anyone who never dials. The phone disappears for them, including the reminder to confirm a mobile number. |
+
+<Warning>
+  A **Junior Agent** starts with **Export to a file** and **Delete records** unticked. If you want a junior to be able to export or delete, tick the box for that person.
+</Warning>
+
+### Sections they can open
+
+Tick or untick **Dashboard**, **Review**, **Contacts**, **Calls & Tasks**, **Deals & Leads**, **Properties**, and **Marketing**. An unticked section disappears from that person's left menu. Commissions and production numbers have their own switches under **Money**.
+
+---
+
+## Whose name goes on a new contact
+
+- **Someone who sees only their own records** (a Junior Agent by default): every contact they add or import is assigned to them. That is always on, so they can find what they add. The contacts still belong to the team's account.
+- **The owner, or anyone with the whole database**: contacts they add or import carry their name when **Put their name on contacts they add** is ticked. This is a label for filtering, not a wall. Everyone with the whole database still sees them.
+- **Someone who loads leads for the team**: untick that box and their adds stay unassigned.
+
+When the owner or an Admin imports a file, the import screen asks **Whose contacts are these?** Pick **Me**, a teammate (to load that person's file for them), or **Nobody (shared)**. The question only appears once you have at least one teammate.
+
+Contacts that were already in your account are not reassigned by any of this.
+
+---
+
+## Share one contact or deal with a teammate
+
+Assignment is one person per record. When two or three people need to work the same contact or deal, without any of them seeing the rest of your book, use **Shared with**.
 
 <Steps>
-  <Step title="Open Team settings">
-    Go to **Settings > Team**.
+  <Step title="Open the contact or the deal">
+    **Shared with** sits near the tags on a contact page, and under the deal team on a deal.
   </Step>
-  <Step title="Find the member">
-    Locate the person you want to remove in the members list.
+  <Step title="Pick a teammate">
+    Click **Share** and choose the person. To add another, click **Add**.
   </Step>
-  <Step title="Open their menu">
-    Click the **three-dot menu** to the right of their name.
-  </Step>
-  <Step title="Remove them">
-    Click **Remove**. Confirm when prompted.
+  <Step title="Stop sharing">
+    Click the **x** next to their name.
   </Step>
 </Steps>
 
+A person a record is shared with can see and work it just as if it were assigned to them. Sharing a deal also shares its contact.
+
+---
+
+## Seat type
+
+Beside the role, each teammate has a seat type. The role is what they can see. The seat is whether they are a licensed agent.
+
+| Seat | Who it is for |
+|---|---|
+| **Licensed agent** | A broker or agent, junior or partner. Can be on commission splits and get credit for deals they source. |
+| **Support staff** | A transaction coordinator, assistant, or team manager. Cannot be put on a commission split. |
+
+So a team manager can be an **Admin** and **Support staff**, and a partner can be an **Admin** and a **Licensed agent**.
+
 <Warning>
-  Removing a member does not delete their contacts or deals. Those records stay in your account and will be visible to Admins. Reassign any open deals before removing the member if needed.
+  A **Support staff** seat cannot be given a split on a deal team or be added to Deal Sourcing. If CRE Fuel refuses with a message that someone "is on your team as support staff," and they are a licensed agent, switch their seat to **Licensed agent** here first. Brokers from other firms are not affected.
 </Warning>
+
+---
+
+## Deal Sourcing
+
+The **Deal Sourcing** card on the same page is off by default. Turn it on if you pay a teammate a cut of deals they source for you. You build a list of sourcing brokers and each one's cut, it is applied at close, and a **Sourced by** field appears on every contact so you can tag who brought them in. Leave it off and none of that shows up.
+
+---
+
+## Remove a teammate
+
+<Steps>
+  <Step title="Open Teammates">
+    Go to **Settings → Team → Teammates**.
+  </Step>
+  <Step title="Click the trash icon on their row">
+    It asks **Remove from team?**
+  </Step>
+  <Step title="Confirm">
+    Click **Remove**.
+  </Step>
+</Steps>
+
+Removing a teammate takes away their sign-in. It does not delete contacts or deals. Reassign anything still assigned to them so it does not go unworked.
