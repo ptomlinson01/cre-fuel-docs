@@ -1,0 +1,63 @@
+---
+title: "Metrics: Tell CRE Fuel Which Stages Count as Accepted and Closed"
+sidebarTitle: "Metrics"
+description: "Choose which pipeline stages count toward Offers Accepted and Sales Closed, either by matching stage names or by pinning one exact stage."
+---
+
+Some of your numbers are counted from where a deal sits in your pipelines. This page decides which stages count.
+
+Go to **Settings → Deal Setup → Metrics**. The settings apply to the whole account. Anyone on the account who can open Settings can see and change them.
+
+Most brokers never need to touch this page. Open it if **Offers Accepted** or **Sales Closed** is counting the wrong deals.
+
+## The three cards
+
+There is one card each for **LOI Sent**, **Offers Accepted (Under Contract)** and **Sales Closed**. Every card has the same three parts.
+
+| Part | What it does |
+|---|---|
+| **Currently resolves to:** | Shows the stage this card matches right now, written as pipeline → stage. It ends in (auto) when the match came from a name pattern. It shows a dash when nothing matches. |
+| The stage dropdown | Starts on **Auto-match by name patterns ↓**. Pick a stage here to pin it. |
+| **Name patterns (comma-separated)** | The words CRE Fuel looks for in your stage names when no stage is pinned. |
+
+## How matching by name works
+
+A stage matches when its name contains one of the patterns. Capital letters do not matter. Separate patterns with commas.
+
+The patterns start as:
+
+| Card | Starting patterns |
+|---|---|
+| **LOI Sent** | true offer, loi sent, offer sent |
+| **Offers Accepted (Under Contract)** | under contract, accepted offer, offer accepted |
+| **Sales Closed** | closed won, closed |
+
+For **Offers Accepted** and **Sales Closed**, every matching stage in every pipeline that feeds your numbers is counted. The **Currently resolves to:** line only shows the first one it finds.
+
+If you have told CRE Fuel what a stage counts as on the Pipelines page, that choice is used for that stage and its name is ignored. See [Pipelines](/settings/pipelines).
+
+## Pin one exact stage
+
+<Steps>
+  <Step title="Open the dropdown on the card">
+    It lists every stage in every pipeline. Type to search.
+  </Step>
+  <Step title="Pick the stage">
+    The **Currently resolves to:** line updates right away.
+  </Step>
+  <Step title="Click Save metrics">
+    **Discard changes** puts the page back to what was last saved.
+  </Step>
+</Steps>
+
+<Note>
+  A pinned stage wins over everything else, and it is the only stage counted for that number. If you have an accepted stage in more than one pipeline, pinning one of them leaves the others out. To go back, choose **Auto-match by name patterns ↓** and save.
+</Note>
+
+## About LOI Sent
+
+**LOI Sent** is counted from the LOIs you log, not from a pipeline stage. Changing the stage or the patterns on the **LOI Sent** card does not change that number.
+
+## Where the numbers show up
+
+**Offers Accepted** and **Sales Closed** are two of the numbers you can track on your dashboard. Their targets are set on [Goals](/settings/goals).

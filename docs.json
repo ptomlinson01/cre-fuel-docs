@@ -58,15 +58,18 @@
             "group": "Calling and Texting",
             "pages": [
               "calling-texting/making-calls",
+              "calling-texting/microphone-and-speaker",
               "calling-texting/calls-and-tasks",
               "calling-texting/call-recordings-and-notes",
               "calling-texting/voicemail-drop",
               "calling-texting/cadences",
               "calling-texting/reminders",
+              "calling-texting/time-blocks",
               "calling-texting/guided-call-sessions",
               "calling-texting/texting",
               "calling-texting/texting-setup",
-              "calling-texting/mojo-dialer"
+              "calling-texting/mojo-dialer",
+              "calling-texting/calling-switch"
             ]
           },
           {
@@ -105,7 +108,8 @@
               "marketing/audiences",
               "marketing/nurture-campaigns",
               "marketing/sending-email",
-              "marketing/email-templates"
+              "marketing/email-templates",
+              "marketing/email-signature"
             ]
           },
           {
@@ -131,6 +135,13 @@
               "settings/account-settings",
               "settings/team",
               "settings/pipelines",
+              "settings/goals",
+              "settings/metrics",
+              "settings/commission-and-payments",
+              "settings/deal-sources",
+              "settings/deal-roles",
+              "settings/custom-fields",
+              "settings/habits",
               "settings/refer-a-broker",
               "settings/connect-your-ai",
               "troubleshooting/faq"
