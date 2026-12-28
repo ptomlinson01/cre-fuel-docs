@@ -108,6 +108,7 @@
             "pages": [
               "marketing/email-and-text-blasts",
               "marketing/audiences",
+              "marketing/drip-sequences",
               "marketing/nurture-campaigns",
               "marketing/sending-email",
               "marketing/email-templates",
