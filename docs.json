@@ -48,6 +48,7 @@
               "contacts/add-and-search",
               "contacts/tags-and-lists",
               "contacts/filters",
+              "contacts/referral-tree",
               "contacts/bulk-actions-and-export",
               "contacts/duplicates",
               "contacts/import-from-spreadsheet",
@@ -80,7 +81,8 @@
               "deals/tenants",
               "deals/moving-through-stages",
               "deals/deal-card",
-              "deals/closing-and-commissions"
+              "deals/closing-and-commissions",
+              "deals/cap-rate-calculator"
             ]
           },
           {
