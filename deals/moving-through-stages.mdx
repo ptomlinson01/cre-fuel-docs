@@ -10,16 +10,35 @@ description: "Keep your CRE Fuel pipeline accurate by updating deal stages after
 
 Your pipeline is only useful if the stages are current. Every time something meaningful happens on a deal, move the stage forward. It takes about five seconds and keeps your scorecard and forecast accurate.
 
-## The four starting stages
+## The starting stages
 
-Every pipeline starts with the same four stages, on purpose. Sellers, Buyers and Tenants are different work, but "where is this?" should mean the same thing in each.
+Sellers / Landlords, Buyers and Tenants start with the same five stages, on purpose. They are different work, but "where is this?" should mean the same thing in each.
 
 | Stage | What it means |
 |---|---|
-| **New** | The opportunity exists. You have not really started on it. |
-| **Active** | You are working it. On the seller side this is a live, marketed listing. |
+| **New Lead** | They raised a hand. Nothing is real yet. |
+| **Opportunity** | It is real. A seller gave you a price you can work with, or asked for paperwork such as a listing agreement. A buyer or tenant is touring or doing paperwork with you. |
+| **Active** | On the seller side, the property is listed. For a buyer or tenant, a letter of intent is drafted. |
 | **Under Contract** | Signed and in process. On the seller side, the executed PSA is the gate. |
 | **Closed / Won** | The transaction completed. This is the one that counts. |
+
+**Off-Market** is a shorter board for sellers with no listing: **Lead**, **Opportunity**, **Under Contract**, **Won**. Tagging someone `seller-hot` puts them here in Lead by itself.
+
+If someone already has an open card on Sellers / Landlords, the tag does not make a second one.
+
+## A verbal offer decides if a seller is real
+
+When you tick **Verbal offer** on a call, or add one from the contact page, CRE Fuel asks **What did they say?** You have to answer before you can save.
+
+| Answer | What happens |
+|---|---|
+| **Realistic price** | Type their price. The card moves to Opportunity and the price is saved on it. |
+| **Not realistic** | Type their price. The card comes off your board, `seller-hot` comes off, and `seller-10-yr` goes on so they come back around on a long call schedule. |
+| **No price yet** | Nothing moves. They stay a lead. |
+
+After you save, a short message tells you what happened. A deal that is already Active or further along is never moved by this. If someone has two open seller cards, nothing moves, and you move the right one yourself.
+
+To find someone who came off the board, go to **Deals → Leads & Deals** and set **Status** to **Abandoned**. If they turn hot again, tag them `seller-hot` and their card comes back.
 
 <Warning>
   **Winning the listing is not a Won.** Taking a listing moves the deal to **Active**, not to Closed / Won. Won means the transaction closed and there is commission to record.
@@ -29,7 +48,7 @@ Every pipeline starts with the same four stages, on purpose. Sellers, Buyers and
 
 ## Add your own steps
 
-Four stages is where you start, not a limit. If you work in more steps, like a tour or a due diligence period, the account owner can add them in **Settings → Customization → Pipelines**. Each new stage says what it **counts as** (New, Active or Under Contract), so your numbers, Leads and deal cards keep working no matter what you call it. See [Pipelines settings](/settings/pipelines).
+The starting stages are not a limit. If you work in more steps, like a tour or a due diligence period, the account owner can add them in **Settings → Customization → Pipelines**. Each new stage says what it **counts as** (New Lead, Opportunity, Active or Under Contract), so your numbers, Leads and deal cards keep working no matter what you call it. See [Pipelines settings](/settings/pipelines).
 
 ## Move a deal
 
@@ -40,12 +59,12 @@ You can also open the deal and change its stage from the dropdown on the card, o
 **Deals → Leads & Deals** is the same deals as a list: **the list is for working, the board is for seeing.**
 
 <Note>
-  A deal does not have to walk every stage. A transaction you are recording after the fact can go straight to Closed / Won without passing through New, Active and Under Contract.
+  A deal does not have to walk every stage. A transaction you are recording after the fact can go straight to Closed / Won without passing through the stages before it.
 </Note>
 
 ## Listings move to Active on their own
 
-When you set a property's listing status to **On market**, its card is added to your seller pipeline in Active, or moved up from New. Off-market listings are left off the board. See [Sellers and Buyers](/deals/sellers-and-buyers).
+When you set a property's listing status to **On market**, its card is added to your seller pipeline in Active, or moved up from New Lead or Opportunity. If the card was on Off-Market, it moves across. Off-market listings are left off the board. See [Sellers and Buyers](/deals/sellers-and-buyers).
 
 ## Going under contract: when did escrow open?
 
@@ -57,7 +76,7 @@ When you move a deal into Under Contract (or any stage that counts as Under Cont
 
 On a lease, the question is when the lease was drafted, and there's no DD.
 
-The date shows on the deal card as **Opened** (or **Drafted** on a lease), next to the closing date. Click it to change it. Adding it to a deal that's still New or Active moves the deal to Under Contract.
+The date shows on the deal card as **Opened** (or **Drafted** on a lease), next to the closing date. Click it to change it. Adding it to a deal that's still New Lead, Opportunity or Active moves the deal to Under Contract.
 
 Why it matters: your escrow checklist, the Offers Accepted number on your Verdict, and your Deal Funnel all date the deal from this, not from the day you happened to drag the card. Leave it blank and they fall back to the day the deal moved.
 
